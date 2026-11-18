@@ -1,0 +1,8 @@
+numpy>=2.0
+pandas>=2.2
+scikit-learn==1.9.1
+opencv-python-headless==5.0.0.93
+tqdm
+# optional: only for regenerating YOLO detections (src/yolo/run_yolo_players.py)
+# ultralytics
+# torch

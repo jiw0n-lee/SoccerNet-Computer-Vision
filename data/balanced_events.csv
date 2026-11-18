@@ -1,0 +1,520 @@
+event_id,game,half,gameTime,position,label,class,split,team,visibility
+all_event_000004,england_epl/2014-2015/2015-02-21 - 18-00 Crystal Palace 1 - 2 Arsenal,1,1 - 07:05,425896,Penalty,Penalty,train,away,visible
+all_event_000030,england_epl/2015-2016/2015-08-08 - 19-30 Chelsea 2 - 2 Swansea,2,2 - 09:04,544022,Penalty,Penalty,train,away,visible
+all_event_000049,england_epl/2015-2016/2015-08-08 - 19-30 Chelsea 2 - 2 Swansea,1,1 - 25:47,1547751,Indirect free-kick,Free kick,train,away,visible
+all_event_000060,england_epl/2015-2016/2015-08-08 - 19-30 Chelsea 2 - 2 Swansea,1,1 - 43:15,2595257,Indirect free-kick,Free kick,train,home,visible
+all_event_000067,england_epl/2015-2016/2015-08-23 - 15-30 West Brom 2 - 3 Chelsea,2,2 - 02:02,122824,Corner,Corner,train,home,visible
+all_event_000076,england_epl/2015-2016/2015-08-23 - 15-30 West Brom 2 - 3 Chelsea,1,1 - 13:03,783751,Penalty,Penalty,train,home,visible
+all_event_000122,england_epl/2015-2016/2015-11-07 - 18-00 Manchester United 2 - 0 West Brom,2,2 - 40:37,2437282,Corner,Corner,test,home,visible
+all_event_000125,england_epl/2015-2016/2015-11-07 - 18-00 Manchester United 2 - 0 West Brom,2,2 - 45:52,2752532,Penalty,Penalty,test,home,visible
+all_event_000126,england_epl/2015-2016/2015-12-19 - 18-00 Chelsea 3 - 1 Sunderland,2,2 - 04:14,254971,Penalty,Penalty,test,home,visible
+all_event_000145,england_epl/2015-2016/2015-12-19 - 18-00 Chelsea 3 - 1 Sunderland,2,2 - 43:57,2637005,Direct free-kick,Free kick,test,home,visible
+all_event_000164,england_epl/2015-2016/2015-12-26 - 18-00 Chelsea 2 - 2 Watford,2,2 - 34:29,2069378,Penalty,Penalty,train,home,visible
+all_event_000170,england_epl/2015-2016/2015-12-26 - 18-00 Chelsea 2 - 2 Watford,1,1 - 41:37,2497266,Penalty,Penalty,train,away,visible
+all_event_000177,england_epl/2015-2016/2015-12-26 - 18-00 Manchester City 4 - 1 Sunderland,2,2 - 12:53,773226,Corner,Corner,val,away,visible
+all_event_000180,england_epl/2015-2016/2015-12-26 - 18-00 Manchester City 4 - 1 Sunderland,2,2 - 23:33,1413054,Penalty,Penalty,val,home,visible
+all_event_000187,england_epl/2015-2016/2015-12-26 - 18-00 Manchester City 4 - 1 Sunderland,1,1 - 41:25,2485201,Corner,Corner,val,home,visible
+all_event_000191,england_epl/2015-2016/2016-01-23 - 20-30 West Ham 2 - 2 Manchester City,1,1 - 02:37,157410,Indirect free-kick,Free kick,train,away,visible
+all_event_000195,england_epl/2015-2016/2016-01-23 - 20-30 West Ham 2 - 2 Manchester City,1,1 - 08:45,525720,Penalty,Penalty,train,away,visible
+all_event_000215,england_epl/2015-2016/2016-02-14 - 19-15 Manchester City 1 - 2 Tottenham,2,2 - 07:56,476036,Penalty,Penalty,test,away,visible
+all_event_000217,england_epl/2015-2016/2016-02-14 - 19-15 Manchester City 1 - 2 Tottenham,2,2 - 09:19,559770,Corner,Corner,test,home,visible
+all_event_000230,england_epl/2015-2016/2016-02-14 - 19-15 Manchester City 1 - 2 Tottenham,2,2 - 34:18,2058095,Indirect free-kick,Free kick,test,away,visible
+all_event_000248,england_epl/2015-2016/2016-03-05 - 18-00 Manchester City 4 - 0 Aston Villa,2,2 - 27:26,1646563,Penalty,Penalty,train,home,visible
+all_event_000274,england_epl/2015-2016/2016-03-19 - 18-00 Chelsea 2 - 2 West Ham,1,1 - 23:14,1394423,Corner,Corner,val,away,visible
+all_event_000283,england_epl/2015-2016/2016-03-19 - 18-00 Chelsea 2 - 2 West Ham,1,1 - 34:20,2060286,Direct free-kick,Free kick,val,home,visible
+all_event_000291,england_epl/2015-2016/2016-03-19 - 18-00 Chelsea 2 - 2 West Ham,2,2 - 43:22,2602495,Penalty,Penalty,val,home,visible
+all_event_000295,england_epl/2015-2016/2016-04-09 - 19-30 Manchester City 2 - 1 West Brom,2,2 - 03:14,194300,Direct free-kick,Free kick,train,away,visible
+all_event_000304,england_epl/2015-2016/2016-04-09 - 19-30 Manchester City 2 - 1 West Brom,1,1 - 18:08,1088113,Penalty,Penalty,train,home,visible
+all_event_000308,england_epl/2015-2016/2016-04-09 - 19-30 Manchester City 2 - 1 West Brom,2,2 - 29:53,1793813,Corner,Corner,train,away,visible
+all_event_000309,england_epl/2015-2016/2016-04-09 - 19-30 Manchester City 2 - 1 West Brom,2,2 - 31:33,1893632,Indirect free-kick,Free kick,train,home,visible
+all_event_000311,england_epl/2015-2016/2016-04-09 - 19-30 Manchester City 2 - 1 West Brom,1,1 - 33:00,1980696,Indirect free-kick,Free kick,train,home,visible
+all_event_000314,england_epl/2015-2016/2016-04-09 - 19-30 Manchester City 2 - 1 West Brom,1,1 - 39:07,2347200,Corner,Corner,train,home,visible
+all_event_000326,england_epl/2016-2017/2016-08-14 - 18-00 Arsenal 3 - 4 Liverpool,1,1 - 17:15,1035504,Indirect free-kick,Free kick,train,home,visible
+all_event_000337,england_epl/2016-2017/2016-08-14 - 18-00 Arsenal 3 - 4 Liverpool,1,1 - 29:02,1742657,Penalty,Penalty,train,home,visible
+all_event_000344,england_epl/2016-2017/2016-08-14 - 18-00 Arsenal 3 - 4 Liverpool,2,2 - 34:55,2095669,Indirect free-kick,Free kick,train,away,visible
+all_event_000359,england_epl/2016-2017/2016-08-14 - 18-00 Arsenal 3 - 4 Liverpool,1,1 - 45:57,2757838,Direct free-kick,Free kick,train,away,visible
+all_event_000363,england_epl/2016-2017/2016-08-27 - 14-30 Tottenham 1 - 1 Liverpool,1,1 - 05:34,334492,Direct free-kick,Free kick,train,home,visible
+all_event_000368,england_epl/2016-2017/2016-08-27 - 14-30 Tottenham 1 - 1 Liverpool,1,1 - 09:43,583686,Indirect free-kick,Free kick,train,away,visible
+all_event_000388,england_epl/2016-2017/2016-08-27 - 14-30 Tottenham 1 - 1 Liverpool,1,1 - 32:23,1943176,Indirect free-kick,Free kick,train,home,visible
+all_event_000398,england_epl/2016-2017/2016-08-27 - 14-30 Tottenham 1 - 1 Liverpool,1,1 - 42:48,2568624,Penalty,Penalty,train,away,visible
+all_event_000423,england_epl/2016-2017/2016-09-10 - 17-00 Arsenal 2 - 1 Southampton,2,2 - 38:33,2313917,Corner,Corner,test,away,visible
+all_event_000430,england_epl/2016-2017/2016-09-10 - 17-00 Arsenal 2 - 1 Southampton,2,2 - 48:42,2922960,Penalty,Penalty,test,home,visible
+all_event_000441,england_epl/2016-2017/2016-09-17 - 17-00 Hull City 1 - 4 Arsenal,1,1 - 15:52,952798,Indirect free-kick,Free kick,train,away,visible
+all_event_000449,england_epl/2016-2017/2016-09-17 - 17-00 Hull City 1 - 4 Arsenal,2,2 - 33:09,1989960,Penalty,Penalty,train,home,visible
+all_event_000453,england_epl/2016-2017/2016-09-17 - 17-00 Hull City 1 - 4 Arsenal,1,1 - 40:22,2422640,Penalty,Penalty,train,away,visible
+all_event_000460,england_epl/2016-2017/2016-10-01 - 14-30 Swansea 1 - 2 Liverpool,2,2 - 08:37,517813,Direct free-kick,Free kick,test,away,visible
+all_event_000464,england_epl/2016-2017/2016-10-01 - 14-30 Swansea 1 - 2 Liverpool,1,1 - 16:34,994753,Indirect free-kick,Free kick,test,away,visible
+all_event_000487,england_epl/2016-2017/2016-10-01 - 14-30 Swansea 1 - 2 Liverpool,2,2 - 38:26,2306360,Penalty,Penalty,test,away,visible
+all_event_000496,england_epl/2016-2017/2016-10-29 - 14-30 Sunderland 1 - 4 Arsenal,1,1 - 04:14,254995,Corner,Corner,train,away,visible
+all_event_000498,england_epl/2016-2017/2016-10-29 - 14-30 Sunderland 1 - 4 Arsenal,1,1 - 05:59,359964,Indirect free-kick,Free kick,train,home,visible
+all_event_000506,england_epl/2016-2017/2016-10-29 - 14-30 Sunderland 1 - 4 Arsenal,1,1 - 16:06,966257,Indirect free-kick,Free kick,train,home,visible
+all_event_000507,england_epl/2016-2017/2016-10-29 - 14-30 Sunderland 1 - 4 Arsenal,2,2 - 19:46,1186486,Penalty,Penalty,train,home,visible
+all_event_000516,england_epl/2016-2017/2016-10-29 - 14-30 Sunderland 1 - 4 Arsenal,2,2 - 28:23,1703977,Corner,Corner,train,away,visible
+all_event_000518,england_epl/2016-2017/2016-10-29 - 14-30 Sunderland 1 - 4 Arsenal,2,2 - 30:15,1815237,Corner,Corner,train,away,visible
+all_event_000566,england_epl/2016-2017/2016-10-29 - 17-00 Tottenham 1 - 1 Leicester,2,2 - 42:05,2525204,Indirect free-kick,Free kick,val,away,visible
+all_event_000568,england_epl/2016-2017/2016-10-29 - 17-00 Tottenham 1 - 1 Leicester,1,1 - 43:13,2593120,Penalty,Penalty,val,home,visible
+all_event_000571,england_epl/2016-2017/2016-11-26 - 18-00 Liverpool 2 - 0 Sunderland,1,1 - 02:20,140286,Indirect free-kick,Free kick,test,away,visible
+all_event_000586,england_epl/2016-2017/2016-11-26 - 18-00 Liverpool 2 - 0 Sunderland,2,2 - 27:27,1647594,Corner,Corner,test,home,visible
+all_event_000587,england_epl/2016-2017/2016-11-26 - 18-00 Liverpool 2 - 0 Sunderland,2,2 - 27:56,1676829,Corner,Corner,test,home,visible
+all_event_000589,england_epl/2016-2017/2016-11-26 - 18-00 Liverpool 2 - 0 Sunderland,2,2 - 32:38,1958701,Corner,Corner,test,home,visible
+all_event_000592,england_epl/2016-2017/2016-11-26 - 18-00 Liverpool 2 - 0 Sunderland,1,1 - 40:47,2447657,Corner,Corner,test,home,visible
+all_event_000595,england_epl/2016-2017/2016-11-26 - 18-00 Liverpool 2 - 0 Sunderland,2,2 - 45:09,2709442,Penalty,Penalty,test,home,visible
+all_event_000597,england_epl/2016-2017/2016-12-04 - 16-30 Bournemouth 4 - 3 Liverpool,2,2 - 02:19,139729,Indirect free-kick,Free kick,train,home,visible
+all_event_000605,england_epl/2016-2017/2016-12-04 - 16-30 Bournemouth 4 - 3 Liverpool,2,2 - 10:48,648210,Penalty,Penalty,train,home,visible
+all_event_000611,england_epl/2016-2017/2016-12-04 - 16-30 Bournemouth 4 - 3 Liverpool,1,1 - 15:40,940805,Corner,Corner,train,away,visible
+all_event_000624,england_epl/2016-2017/2016-12-04 - 16-30 Bournemouth 4 - 3 Liverpool,1,1 - 36:10,2170369,Corner,Corner,train,home,visible
+all_event_000648,england_epl/2016-2017/2017-01-02 - 18-00 Sunderland 2 - 2 Liverpool,1,1 - 24:43,1483571,Penalty,Penalty,val,home,visible
+all_event_000649,england_epl/2016-2017/2017-01-02 - 18-00 Sunderland 2 - 2 Liverpool,2,2 - 26:15,1575681,Corner,Corner,val,away,visible
+all_event_000652,england_epl/2016-2017/2017-01-02 - 18-00 Sunderland 2 - 2 Liverpool,1,1 - 30:03,1803740,Indirect free-kick,Free kick,val,home,visible
+all_event_000657,england_epl/2016-2017/2017-01-02 - 18-00 Sunderland 2 - 2 Liverpool,2,2 - 38:43,2323080,Penalty,Penalty,val,home,visible
+all_event_000662,england_epl/2016-2017/2017-01-15 - 19-00 Manchester United 1 - 1 Liverpool,1,1 - 03:18,198051,Corner,Corner,val,away,visible
+all_event_000666,england_epl/2016-2017/2017-01-15 - 19-00 Manchester United 1 - 1 Liverpool,2,2 - 04:47,287392,Corner,Corner,val,home,visible
+all_event_000674,england_epl/2016-2017/2017-01-15 - 19-00 Manchester United 1 - 1 Liverpool,2,2 - 12:15,735762,Indirect free-kick,Free kick,val,home,visible
+all_event_000681,england_epl/2016-2017/2017-01-15 - 19-00 Manchester United 1 - 1 Liverpool,1,1 - 26:36,1596488,Penalty,Penalty,val,away,visible
+all_event_000683,england_epl/2016-2017/2017-01-15 - 19-00 Manchester United 1 - 1 Liverpool,1,1 - 31:24,1884321,Corner,Corner,val,home,visible
+all_event_000685,england_epl/2016-2017/2017-01-15 - 19-00 Manchester United 1 - 1 Liverpool,1,1 - 32:44,1964732,Corner,Corner,val,home,visible
+all_event_000689,england_epl/2016-2017/2017-01-15 - 19-00 Manchester United 1 - 1 Liverpool,1,1 - 35:24,2124150,Indirect free-kick,Free kick,val,home,visible
+all_event_000693,england_epl/2016-2017/2017-01-15 - 19-00 Manchester United 1 - 1 Liverpool,2,2 - 36:59,2219521,Indirect free-kick,Free kick,val,away,visible
+all_event_000698,england_epl/2016-2017/2017-01-15 - 19-00 Manchester United 1 - 1 Liverpool,1,1 - 42:52,2572973,Corner,Corner,val,away,visible
+all_event_000712,england_epl/2016-2017/2017-01-31 - 23-00 Liverpool 1 - 1 Chelsea,1,1 - 19:42,1182928,Corner,Corner,train,away,visible
+all_event_000721,england_epl/2016-2017/2017-01-31 - 23-00 Liverpool 1 - 1 Chelsea,1,1 - 29:19,1759118,Corner,Corner,train,away,visible
+all_event_000722,england_epl/2016-2017/2017-01-31 - 23-00 Liverpool 1 - 1 Chelsea,2,2 - 30:58,1858840,Penalty,Penalty,train,away,visible
+all_event_000723,england_epl/2016-2017/2017-01-31 - 23-00 Liverpool 1 - 1 Chelsea,2,2 - 31:26,1886114,Corner,Corner,train,away,visible
+all_event_000737,england_epl/2016-2017/2017-01-31 - 23-00 Liverpool 1 - 1 Chelsea,1,1 - 44:21,2661018,Indirect free-kick,Free kick,train,away,visible
+all_event_000739,england_epl/2016-2017/2017-05-13 - 14-30 Manchester City 2 - 1 Leicester,1,1 - 03:00,180829,Corner,Corner,train,home,visible
+all_event_000755,england_epl/2016-2017/2017-05-13 - 14-30 Manchester City 2 - 1 Leicester,1,1 - 20:07,1207651,Direct free-kick,Free kick,train,away,visible
+all_event_000757,england_epl/2016-2017/2017-05-13 - 14-30 Manchester City 2 - 1 Leicester,1,1 - 22:56,1376495,Corner,Corner,train,home,visible
+all_event_000760,england_epl/2016-2017/2017-05-13 - 14-30 Manchester City 2 - 1 Leicester,1,1 - 26:50,1610401,Corner,Corner,train,home,visible
+all_event_000764,england_epl/2016-2017/2017-05-13 - 14-30 Manchester City 2 - 1 Leicester,2,2 - 31:29,1889881,Penalty,Penalty,train,away,visible
+all_event_000770,england_epl/2016-2017/2017-05-13 - 14-30 Manchester City 2 - 1 Leicester,1,1 - 35:24,2124287,Penalty,Penalty,train,home,visible
+all_event_000777,europe_uefa-champions-league/2014-2015/2014-11-04 - 22-45 Arsenal 3 - 3 Anderlecht,2,2 - 02:58,178219,Corner,Corner,train,home,visible
+all_event_000788,europe_uefa-champions-league/2014-2015/2014-11-04 - 22-45 Arsenal 3 - 3 Anderlecht,1,1 - 24:22,1462685,Penalty,Penalty,train,home,visible
+all_event_000789,europe_uefa-champions-league/2014-2015/2014-11-04 - 22-45 Arsenal 3 - 3 Anderlecht,2,2 - 27:03,1623244,Penalty,Penalty,train,away,visible
+all_event_000803,europe_uefa-champions-league/2014-2015/2014-11-04 - 22-45 Arsenal 3 - 3 Anderlecht,1,1 - 42:27,2547277,Corner,Corner,train,home,visible
+all_event_000824,europe_uefa-champions-league/2014-2015/2014-12-09 - 22-45 Real Madrid 4 - 0 Ludogorets,1,1 - 19:42,1182616,Penalty,Penalty,train,home,visible
+all_event_000857,europe_uefa-champions-league/2014-2015/2014-12-10 - 22-45 Bayern Munich 3 - 0 CSKA Moscow,1,1 - 17:06,1026778,Penalty,Penalty,train,home,visible
+all_event_000872,europe_uefa-champions-league/2014-2015/2014-12-10 - 22-45 Bayern Munich 3 - 0 CSKA Moscow,2,2 - 37:40,2260078,Corner,Corner,train,home,visible
+all_event_000873,europe_uefa-champions-league/2014-2015/2014-12-10 - 22-45 Bayern Munich 3 - 0 CSKA Moscow,1,1 - 38:31,2311931,Corner,Corner,train,away,visible
+all_event_000919,europe_uefa-champions-league/2014-2015/2015-02-24 - 22-45 Manchester City 1 - 2 Barcelona,2,2 - 48:32,2912837,Penalty,Penalty,train,away,visible
+all_event_000922,europe_uefa-champions-league/2014-2015/2015-03-11 - 22-45 Bayern Munich 7 - 0 Shakhtar Donetsk,1,1 - 03:29,209149,Penalty,Penalty,test,home,visible
+all_event_000947,europe_uefa-champions-league/2014-2015/2015-03-11 - 22-45 Bayern Munich 7 - 0 Shakhtar Donetsk,2,2 - 41:24,2484951,Corner,Corner,test,away,visible
+all_event_000949,europe_uefa-champions-league/2014-2015/2015-03-11 - 22-45 Bayern Munich 7 - 0 Shakhtar Donetsk,1,1 - 43:13,2593609,Indirect free-kick,Free kick,test,away,visible
+all_event_000953,europe_uefa-champions-league/2014-2015/2015-03-18 - 22-45 Barcelona 1 - 0 Manchester City,1,1 - 08:48,528589,Corner,Corner,train,away,visible
+all_event_000966,europe_uefa-champions-league/2014-2015/2015-03-18 - 22-45 Barcelona 1 - 0 Manchester City,2,2 - 32:21,1941235,Penalty,Penalty,train,away,visible
+all_event_000985,europe_uefa-champions-league/2014-2015/2015-04-14 - 21-45 Juventus 1 - 0 Monaco,2,2 - 11:25,685628,Penalty,Penalty,train,home,visible
+all_event_001004,europe_uefa-champions-league/2014-2015/2015-04-14 - 21-45 Juventus 1 - 0 Monaco,2,2 - 39:23,2363605,Corner,Corner,train,home,visible
+all_event_001005,europe_uefa-champions-league/2014-2015/2015-04-14 - 21-45 Juventus 1 - 0 Monaco,2,2 - 40:12,2412851,Corner,Corner,train,home,visible
+all_event_001007,europe_uefa-champions-league/2014-2015/2015-04-14 - 21-45 Juventus 1 - 0 Monaco,2,2 - 42:35,2555072,Indirect free-kick,Free kick,train,away,visible
+all_event_001010,europe_uefa-champions-league/2014-2015/2015-04-15 - 21-45 FC Porto 3 - 1 Bayern Munich,2,2 - 02:38,158297,Indirect free-kick,Free kick,train,home,visible
+all_event_001011,europe_uefa-champions-league/2014-2015/2015-04-15 - 21-45 FC Porto 3 - 1 Bayern Munich,1,1 - 02:56,176190,Penalty,Penalty,train,home,visible
+all_event_001034,europe_uefa-champions-league/2014-2015/2015-04-15 - 21-45 FC Porto 3 - 1 Bayern Munich,1,1 - 27:23,1643059,Corner,Corner,train,away,visible
+all_event_001049,europe_uefa-champions-league/2014-2015/2015-04-15 - 21-45 FC Porto 3 - 1 Bayern Munich,1,1 - 40:28,2428901,Indirect free-kick,Free kick,train,home,visible
+all_event_001050,europe_uefa-champions-league/2014-2015/2015-04-15 - 21-45 FC Porto 3 - 1 Bayern Munich,2,2 - 41:40,2500917,Corner,Corner,train,away,visible
+all_event_001066,europe_uefa-champions-league/2014-2015/2015-05-05 - 21-45 Juventus 2 - 1 Real Madrid,2,2 - 11:57,717298,Penalty,Penalty,train,home,visible
+all_event_001092,europe_uefa-champions-league/2014-2015/2015-05-05 - 21-45 Juventus 2 - 1 Real Madrid,2,2 - 46:06,2766608,Direct free-kick,Free kick,train,home,visible
+all_event_001104,europe_uefa-champions-league/2015-2016/2015-09-15 - 21-45 Real Madrid 4 - 0 Shakhtar Donetsk,2,2 - 09:36,576120,Penalty,Penalty,train,home,visible
+all_event_001108,europe_uefa-champions-league/2015-2016/2015-09-15 - 21-45 Real Madrid 4 - 0 Shakhtar Donetsk,2,2 - 17:54,1074398,Penalty,Penalty,train,home,visible
+all_event_001123,europe_uefa-champions-league/2015-2016/2015-09-15 - 21-45 Real Madrid 4 - 0 Shakhtar Donetsk,2,2 - 39:26,2366616,Corner,Corner,train,home,visible
+all_event_001127,europe_uefa-champions-league/2015-2016/2015-09-15 - 21-45 Sevilla 3 - 0 B. Monchengladbach,2,2 - 01:41,101029,Penalty,Penalty,train,home,visible
+all_event_001130,europe_uefa-champions-league/2015-2016/2015-09-15 - 21-45 Sevilla 3 - 0 B. Monchengladbach,2,2 - 04:07,247040,Penalty,Penalty,train,home,visible
+all_event_001141,europe_uefa-champions-league/2015-2016/2015-09-15 - 21-45 Sevilla 3 - 0 B. Monchengladbach,2,2 - 15:12,912018,Indirect free-kick,Free kick,train,away,visible
+all_event_001142,europe_uefa-champions-league/2015-2016/2015-09-15 - 21-45 Sevilla 3 - 0 B. Monchengladbach,2,2 - 20:54,1254440,Penalty,Penalty,train,home,visible
+all_event_001159,europe_uefa-champions-league/2015-2016/2015-09-15 - 21-45 Sevilla 3 - 0 B. Monchengladbach,1,1 - 39:31,2371850,Indirect free-kick,Free kick,train,home,visible
+all_event_001173,europe_uefa-champions-league/2015-2016/2015-09-16 - 21-45 Bayer Leverkusen 4 - 1 BATE,1,1 - 16:32,992858,Indirect free-kick,Free kick,train,away,visible
+all_event_001185,europe_uefa-champions-league/2015-2016/2015-09-16 - 21-45 Bayer Leverkusen 4 - 1 BATE,2,2 - 29:32,1772997,Penalty,Penalty,train,home,visible
+all_event_001197,europe_uefa-champions-league/2015-2016/2015-09-16 - 21-45 Chelsea 4 - 0 Maccabi Tel Aviv,1,1 - 05:13,313683,Penalty,Penalty,train,home,visible
+all_event_001214,europe_uefa-champions-league/2015-2016/2015-09-16 - 21-45 Chelsea 4 - 0 Maccabi Tel Aviv,1,1 - 24:14,1454311,Corner,Corner,train,home,visible
+all_event_001222,europe_uefa-champions-league/2015-2016/2015-09-16 - 21-45 Chelsea 4 - 0 Maccabi Tel Aviv,1,1 - 31:54,1914212,Corner,Corner,train,home,visible
+all_event_001237,europe_uefa-champions-league/2015-2016/2015-09-16 - 21-45 Chelsea 4 - 0 Maccabi Tel Aviv,1,1 - 48:30,2910136,Penalty,Penalty,train,home,visible
+all_event_001241,europe_uefa-champions-league/2015-2016/2015-09-16 - 21-45 Gent 1 - 1 Lyon,2,2 - 04:30,270421,Corner,Corner,train,away,visible
+all_event_001274,europe_uefa-champions-league/2015-2016/2015-09-16 - 21-45 Gent 1 - 1 Lyon,2,2 - 42:47,2567640,Penalty,Penalty,train,away,visible
+all_event_001276,europe_uefa-champions-league/2015-2016/2015-09-16 - 21-45 Gent 1 - 1 Lyon,2,2 - 43:46,2626209,Corner,Corner,train,away,visible
+all_event_001287,europe_uefa-champions-league/2015-2016/2015-09-16 - 21-45 Olympiakos Piraeus 0 - 3 Bayern Munich,1,1 - 13:24,804479,Indirect free-kick,Free kick,train,home,visible
+all_event_001298,europe_uefa-champions-league/2015-2016/2015-09-16 - 21-45 Olympiakos Piraeus 0 - 3 Bayern Munich,1,1 - 25:15,1515812,Direct free-kick,Free kick,train,away,visible
+all_event_001307,europe_uefa-champions-league/2015-2016/2015-09-16 - 21-45 Olympiakos Piraeus 0 - 3 Bayern Munich,2,2 - 36:12,2172719,Indirect free-kick,Free kick,train,home,visible
+all_event_001319,europe_uefa-champions-league/2015-2016/2015-09-16 - 21-45 Olympiakos Piraeus 0 - 3 Bayern Munich,2,2 - 46:19,2779040,Penalty,Penalty,train,away,visible
+all_event_001320,europe_uefa-champions-league/2015-2016/2015-11-03 - 22-45 Shakhtar Donetsk 4 - 0 Malmo FF,2,2 - 02:20,140713,Penalty,Penalty,train,home,visible
+all_event_001328,europe_uefa-champions-league/2015-2016/2015-11-03 - 22-45 Shakhtar Donetsk 4 - 0 Malmo FF,1,1 - 12:28,748726,Corner,Corner,train,home,visible
+all_event_001348,europe_uefa-champions-league/2015-2016/2015-11-03 - 22-45 Shakhtar Donetsk 4 - 0 Malmo FF,1,1 - 36:18,2178959,Corner,Corner,train,home,visible
+all_event_001383,europe_uefa-champions-league/2015-2016/2015-11-04 - 22-45 Barcelona 3 - 0 BATE,1,1 - 29:54,1794270,Penalty,Penalty,train,home,visible
+all_event_001397,europe_uefa-champions-league/2015-2016/2015-11-04 - 22-45 Gent 1 - 0 Valencia,2,2 - 03:28,208045,Penalty,Penalty,train,home,visible
+all_event_001399,europe_uefa-champions-league/2015-2016/2015-11-04 - 22-45 Gent 1 - 0 Valencia,1,1 - 06:34,394396,Corner,Corner,train,home,visible
+all_event_001412,europe_uefa-champions-league/2015-2016/2015-11-04 - 22-45 Gent 1 - 0 Valencia,2,2 - 22:30,1350137,Indirect free-kick,Free kick,train,home,visible
+all_event_001424,europe_uefa-champions-league/2015-2016/2015-11-04 - 22-45 Gent 1 - 0 Valencia,2,2 - 34:12,2052055,Corner,Corner,train,away,visible
+all_event_001428,europe_uefa-champions-league/2015-2016/2015-11-04 - 22-45 Gent 1 - 0 Valencia,1,1 - 38:51,2331809,Corner,Corner,train,away,visible
+all_event_001434,europe_uefa-champions-league/2015-2016/2015-11-04 - 22-45 Gent 1 - 0 Valencia,1,1 - 42:47,2567512,Indirect free-kick,Free kick,train,away,visible
+all_event_001436,europe_uefa-champions-league/2015-2016/2015-11-04 - 22-45 Gent 1 - 0 Valencia,1,1 - 44:15,2655702,Indirect free-kick,Free kick,train,away,visible
+all_event_001446,europe_uefa-champions-league/2015-2016/2015-11-04 - 22-45 Maccabi Tel Aviv 1 - 3 FC Porto,2,2 - 11:23,683140,Corner,Corner,train,home,visible
+all_event_001457,europe_uefa-champions-league/2015-2016/2015-11-04 - 22-45 Maccabi Tel Aviv 1 - 3 FC Porto,2,2 - 29:12,1752800,Penalty,Penalty,train,home,visible
+all_event_001458,europe_uefa-champions-league/2015-2016/2015-11-04 - 22-45 Maccabi Tel Aviv 1 - 3 FC Porto,1,1 - 29:45,1785879,Indirect free-kick,Free kick,train,home,visible
+all_event_001464,europe_uefa-champions-league/2015-2016/2015-11-04 - 22-45 Maccabi Tel Aviv 1 - 3 FC Porto,1,1 - 35:17,2117806,Corner,Corner,train,away,visible
+all_event_001480,europe_uefa-champions-league/2015-2016/2015-11-24 - 22-45 Barcelona 6 - 1 AS Roma,2,2 - 03:17,197235,Corner,Corner,train,home,visible
+all_event_001502,europe_uefa-champions-league/2015-2016/2015-11-24 - 22-45 Barcelona 6 - 1 AS Roma,2,2 - 31:18,1878920,Penalty,Penalty,train,home,visible
+all_event_001510,europe_uefa-champions-league/2015-2016/2015-11-24 - 22-45 Barcelona 6 - 1 AS Roma,2,2 - 36:40,2200160,Penalty,Penalty,train,away,visible
+all_event_001520,europe_uefa-champions-league/2015-2016/2015-11-24 - 22-45 Barcelona 6 - 1 AS Roma,1,1 - 42:37,2557048,Indirect free-kick,Free kick,train,away,visible
+all_event_001522,europe_uefa-champions-league/2015-2016/2015-11-24 - 22-45 Barcelona 6 - 1 AS Roma,2,2 - 44:44,2684101,Corner,Corner,train,home,visible
+all_event_001531,europe_uefa-champions-league/2015-2016/2015-11-24 - 22-45 FC Porto 0 - 2 Dyn. Kiev,2,2 - 05:43,343036,Indirect free-kick,Free kick,test,away,visible
+all_event_001553,europe_uefa-champions-league/2015-2016/2015-11-24 - 22-45 FC Porto 0 - 2 Dyn. Kiev,1,1 - 34:47,2087915,Penalty,Penalty,test,away,visible
+all_event_001561,europe_uefa-champions-league/2015-2016/2015-11-24 - 22-45 FC Porto 0 - 2 Dyn. Kiev,2,2 - 41:59,2519170,Corner,Corner,test,away,visible
+all_event_001570,europe_uefa-champions-league/2015-2016/2015-11-25 - 22-45 B. Monchengladbach 4 - 2 Sevilla,2,2 - 07:28,448311,Corner,Corner,train,away,visible
+all_event_001576,europe_uefa-champions-league/2015-2016/2015-11-25 - 22-45 B. Monchengladbach 4 - 2 Sevilla,1,1 - 20:55,1255037,Corner,Corner,train,home,visible
+all_event_001582,europe_uefa-champions-league/2015-2016/2015-11-25 - 22-45 B. Monchengladbach 4 - 2 Sevilla,1,1 - 31:42,1902280,Corner,Corner,train,away,visible
+all_event_001590,europe_uefa-champions-league/2015-2016/2015-11-25 - 22-45 B. Monchengladbach 4 - 2 Sevilla,2,2 - 45:42,2742725,Penalty,Penalty,train,away,visible
+all_event_001599,europe_uefa-champions-league/2015-2016/2015-11-25 - 22-45 Malmo FF 0 - 5 Paris SG,2,2 - 15:35,935720,Penalty,Penalty,train,home,visible
+all_event_001604,europe_uefa-champions-league/2015-2016/2015-11-25 - 22-45 Malmo FF 0 - 5 Paris SG,1,1 - 22:29,1349219,Corner,Corner,train,home,visible
+all_event_001620,europe_uefa-champions-league/2015-2016/2015-11-25 - 22-45 Shakhtar Donetsk 3 - 4 Real Madrid,2,2 - 02:59,179968,Indirect free-kick,Free kick,train,home,visible
+all_event_001630,europe_uefa-champions-league/2015-2016/2015-11-25 - 22-45 Shakhtar Donetsk 3 - 4 Real Madrid,2,2 - 20:38,1238988,Indirect free-kick,Free kick,train,away,visible
+all_event_001639,europe_uefa-champions-league/2015-2016/2015-11-25 - 22-45 Shakhtar Donetsk 3 - 4 Real Madrid,2,2 - 31:47,1907767,Penalty,Penalty,train,home,visible
+all_event_001650,europe_uefa-champions-league/2015-2016/2015-12-09 - 22-45 D. Zagreb 0 - 2 Bayern Munich,2,2 - 01:41,101280,Corner,Corner,val,away,visible
+all_event_001669,europe_uefa-champions-league/2015-2016/2015-12-09 - 22-45 D. Zagreb 0 - 2 Bayern Munich,1,1 - 23:28,1408105,Indirect free-kick,Free kick,val,home,visible
+all_event_001674,europe_uefa-champions-league/2015-2016/2015-12-09 - 22-45 D. Zagreb 0 - 2 Bayern Munich,1,1 - 31:41,1901058,Direct free-kick,Free kick,val,away,visible
+all_event_001680,europe_uefa-champions-league/2015-2016/2015-12-09 - 22-45 D. Zagreb 0 - 2 Bayern Munich,1,1 - 38:23,2303356,Corner,Corner,val,away,visible
+all_event_001684,europe_uefa-champions-league/2015-2016/2015-12-09 - 22-45 D. Zagreb 0 - 2 Bayern Munich,2,2 - 41:40,2500711,Penalty,Penalty,val,away,visible
+all_event_001695,europe_uefa-champions-league/2016-2017/2016-09-13 - 21-45 Barcelona 7 - 0 Celtic,1,1 - 13:07,787368,Corner,Corner,train,home,visible
+all_event_001701,europe_uefa-champions-league/2016-2017/2016-09-13 - 21-45 Barcelona 7 - 0 Celtic,1,1 - 20:19,1219522,Corner,Corner,train,home,visible
+all_event_001704,europe_uefa-champions-league/2016-2017/2016-09-13 - 21-45 Barcelona 7 - 0 Celtic,1,1 - 23:52,1432040,Penalty,Penalty,train,away,visible
+all_event_001722,europe_uefa-champions-league/2016-2017/2016-09-28 - 21-45 Ludogorets 1 - 3 Paris SG,2,2 - 05:07,307731,Direct free-kick,Free kick,train,away,visible
+all_event_001724,europe_uefa-champions-league/2016-2017/2016-09-28 - 21-45 Ludogorets 1 - 3 Paris SG,1,1 - 08:59,539394,Indirect free-kick,Free kick,train,away,visible
+all_event_001728,europe_uefa-champions-league/2016-2017/2016-09-28 - 21-45 Ludogorets 1 - 3 Paris SG,2,2 - 13:12,792920,Penalty,Penalty,train,home,visible
+all_event_001738,europe_uefa-champions-league/2016-2017/2016-09-28 - 21-45 Ludogorets 1 - 3 Paris SG,1,1 - 25:29,1529509,Corner,Corner,train,away,visible
+all_event_001750,europe_uefa-champions-league/2016-2017/2016-09-28 - 21-45 Napoli 4 - 2 Benfica,2,2 - 08:27,507361,Penalty,Penalty,train,home,visible
+all_event_001756,europe_uefa-champions-league/2016-2017/2016-09-28 - 21-45 Napoli 4 - 2 Benfica,2,2 - 13:30,810960,Indirect free-kick,Free kick,train,home,visible
+all_event_001761,europe_uefa-champions-league/2016-2017/2016-09-28 - 21-45 Napoli 4 - 2 Benfica,1,1 - 17:48,1068601,Indirect free-kick,Free kick,train,home,visible
+all_event_001774,europe_uefa-champions-league/2016-2017/2016-09-28 - 21-45 Napoli 4 - 2 Benfica,1,1 - 34:13,2053565,Indirect free-kick,Free kick,train,away,visible
+all_event_001775,europe_uefa-champions-league/2016-2017/2016-09-28 - 21-45 Napoli 4 - 2 Benfica,1,1 - 36:01,2161298,Corner,Corner,train,home,visible
+all_event_001815,europe_uefa-champions-league/2016-2017/2016-10-19 - 21-45 Barcelona 4 - 0 Manchester City,2,2 - 41:46,2506080,Penalty,Penalty,train,home,visible
+all_event_001822,europe_uefa-champions-league/2016-2017/2016-10-19 - 21-45 Paris SG 3 - 0 Basel,1,1 - 02:26,146926,Indirect free-kick,Free kick,train,away,visible
+all_event_001842,europe_uefa-champions-league/2016-2017/2016-10-19 - 21-45 Paris SG 3 - 0 Basel,2,2 - 19:14,1154550,Corner,Corner,train,away,visible
+all_event_001864,europe_uefa-champions-league/2016-2017/2016-10-19 - 21-45 Paris SG 3 - 0 Basel,2,2 - 44:16,2656257,Indirect free-kick,Free kick,train,home,visible
+all_event_001865,europe_uefa-champions-league/2016-2017/2016-10-19 - 21-45 Paris SG 3 - 0 Basel,2,2 - 47:13,2833680,Penalty,Penalty,train,home,visible
+all_event_001885,europe_uefa-champions-league/2016-2017/2016-11-01 - 20-45 Besiktas 1 - 1 Napoli,1,1 - 17:15,1035703,Corner,Corner,train,away,visible
+all_event_001897,europe_uefa-champions-league/2016-2017/2016-11-01 - 20-45 Besiktas 1 - 1 Napoli,2,2 - 30:41,1841247,Corner,Corner,train,home,visible
+all_event_001900,europe_uefa-champions-league/2016-2017/2016-11-01 - 20-45 Besiktas 1 - 1 Napoli,2,2 - 32:57,1977920,Penalty,Penalty,train,home,visible
+all_event_001936,europe_uefa-champions-league/2016-2017/2016-11-23 - 22-45 Arsenal 2 - 2 Paris SG,1,1 - 37:35,2255858,Indirect free-kick,Free kick,train,away,visible
+all_event_001940,europe_uefa-champions-league/2016-2017/2016-11-23 - 22-45 Arsenal 2 - 2 Paris SG,2,2 - 40:11,2411934,Indirect free-kick,Free kick,train,home,visible
+all_event_001941,europe_uefa-champions-league/2016-2017/2016-11-23 - 22-45 Arsenal 2 - 2 Paris SG,1,1 - 45:41,2741720,Penalty,Penalty,train,home,visible
+all_event_001946,europe_uefa-champions-league/2016-2017/2016-11-23 - 22-45 Celtic 0 - 2 Barcelona,2,2 - 09:57,597360,Penalty,Penalty,train,away,visible
+all_event_001961,europe_uefa-champions-league/2016-2017/2016-11-23 - 22-45 Celtic 0 - 2 Barcelona,1,1 - 28:59,1739381,Indirect free-kick,Free kick,train,away,visible
+all_event_001974,europe_uefa-champions-league/2016-2017/2016-11-23 - 22-45 Celtic 0 - 2 Barcelona,2,2 - 43:13,2593070,Indirect free-kick,Free kick,train,home,visible
+all_event_001979,europe_uefa-champions-league/2016-2017/2017-03-08 - 22-45 Barcelona 6 - 1 Paris SG,2,2 - 02:00,120570,Indirect free-kick,Free kick,train,home,visible
+all_event_001982,europe_uefa-champions-league/2016-2017/2017-03-08 - 22-45 Barcelona 6 - 1 Paris SG,2,2 - 04:09,249800,Penalty,Penalty,train,home,visible
+all_event_001983,europe_uefa-champions-league/2016-2017/2017-03-08 - 22-45 Barcelona 6 - 1 Paris SG,1,1 - 04:23,263015,Indirect free-kick,Free kick,train,away,visible
+all_event_002026,europe_uefa-champions-league/2016-2017/2017-03-08 - 22-45 Barcelona 6 - 1 Paris SG,2,2 - 41:34,2494832,Indirect free-kick,Free kick,train,home,visible
+all_event_002031,europe_uefa-champions-league/2016-2017/2017-03-08 - 22-45 Barcelona 6 - 1 Paris SG,2,2 - 45:08,2708200,Penalty,Penalty,train,home,visible
+all_event_002044,europe_uefa-champions-league/2016-2017/2017-04-12 - 21-45 Bayern Munich 1 - 2 Real Madrid,2,2 - 10:42,642243,Corner,Corner,test,away,visible
+all_event_002056,europe_uefa-champions-league/2016-2017/2017-04-12 - 21-45 Bayern Munich 1 - 2 Real Madrid,1,1 - 24:41,1481961,Corner,Corner,test,home,visible
+all_event_002068,europe_uefa-champions-league/2016-2017/2017-04-12 - 21-45 Bayern Munich 1 - 2 Real Madrid,1,1 - 45:53,2753000,Penalty,Penalty,test,home,visible
+all_event_002075,europe_uefa-champions-league/2016-2017/2017-04-18 - 21-45 Real Madrid 4 - 2 Bayern Munich,1,1 - 06:12,372522,Direct free-kick,Free kick,train,home,visible
+all_event_002076,europe_uefa-champions-league/2016-2017/2017-04-18 - 21-45 Real Madrid 4 - 2 Bayern Munich,2,2 - 07:09,429640,Penalty,Penalty,train,away,visible
+all_event_002081,europe_uefa-champions-league/2016-2017/2017-04-18 - 21-45 Real Madrid 4 - 2 Bayern Munich,2,2 - 15:08,908984,Corner,Corner,train,away,visible
+all_event_002089,europe_uefa-champions-league/2016-2017/2017-04-18 - 21-45 Real Madrid 4 - 2 Bayern Munich,1,1 - 27:53,1673048,Corner,Corner,train,away,visible
+all_event_002110,france_ligue-1/2016-2017/2016-08-28 - 21-45 Monaco 3 - 1 Paris SG,1,1 - 10:46,646063,Corner,Corner,train,away,visible
+all_event_002131,france_ligue-1/2016-2017/2016-08-28 - 21-45 Monaco 3 - 1 Paris SG,2,2 - 42:56,2576155,Direct free-kick,Free kick,train,home,visible
+all_event_002134,france_ligue-1/2016-2017/2016-08-28 - 21-45 Monaco 3 - 1 Paris SG,1,1 - 46:24,2784520,Penalty,Penalty,train,home,visible
+all_event_002145,france_ligue-1/2016-2017/2016-09-09 - 21-45 Paris SG 1 - 1 St Etienne,2,2 - 21:02,1262222,Penalty,Penalty,train,home,visible
+all_event_002156,france_ligue-1/2016-2017/2016-09-09 - 21-45 Paris SG 1 - 1 St Etienne,1,1 - 36:03,2163785,Indirect free-kick,Free kick,train,away,visible
+all_event_002163,france_ligue-1/2016-2017/2016-09-09 - 21-45 Paris SG 1 - 1 St Etienne,2,2 - 44:19,2659051,Corner,Corner,train,home,visible
+all_event_002177,france_ligue-1/2016-2017/2016-09-16 - 21-45 Caen 0 - 6 Paris SG,1,1 - 18:16,1096251,Direct free-kick,Free kick,test,home,visible
+all_event_002178,france_ligue-1/2016-2017/2016-09-16 - 21-45 Caen 0 - 6 Paris SG,1,1 - 19:07,1147269,Corner,Corner,test,home,visible
+all_event_002179,france_ligue-1/2016-2017/2016-09-16 - 21-45 Caen 0 - 6 Paris SG,1,1 - 22:09,1329200,Penalty,Penalty,test,away,visible
+all_event_002183,france_ligue-1/2016-2017/2016-09-16 - 21-45 Caen 0 - 6 Paris SG,1,1 - 29:34,1774925,Corner,Corner,test,away,visible
+all_event_002205,france_ligue-1/2016-2017/2016-09-20 - 22-00 Paris SG 3 - 0 Dijon,1,1 - 26:03,1563840,Penalty,Penalty,val,home,visible
+all_event_002218,france_ligue-1/2016-2017/2016-09-23 - 21-45 Toulouse 2 - 0 Paris SG,2,2 - 02:23,143320,Penalty,Penalty,test,home,visible
+all_event_002225,france_ligue-1/2016-2017/2016-09-23 - 21-45 Toulouse 2 - 0 Paris SG,1,1 - 16:46,1006357,Corner,Corner,test,home,visible
+all_event_002235,france_ligue-1/2016-2017/2016-09-23 - 21-45 Toulouse 2 - 0 Paris SG,1,1 - 28:23,1703206,Corner,Corner,test,away,visible
+all_event_002246,france_ligue-1/2016-2017/2016-09-23 - 21-45 Toulouse 2 - 0 Paris SG,1,1 - 39:01,2341883,Corner,Corner,test,away,visible
+all_event_002247,france_ligue-1/2016-2017/2016-09-23 - 21-45 Toulouse 2 - 0 Paris SG,1,1 - 39:31,2371647,Direct free-kick,Free kick,test,home,visible
+all_event_002261,france_ligue-1/2016-2017/2016-11-19 - 19-00 Paris SG 2 - 0 Nantes,2,2 - 12:16,736524,Direct free-kick,Free kick,val,away,visible
+all_event_002274,france_ligue-1/2016-2017/2016-11-19 - 19-00 Paris SG 2 - 0 Nantes,2,2 - 33:32,2012022,Direct free-kick,Free kick,val,home,visible
+all_event_002281,france_ligue-1/2016-2017/2016-11-19 - 19-00 Paris SG 2 - 0 Nantes,1,1 - 43:07,2587466,Corner,Corner,val,away,visible
+all_event_002282,france_ligue-1/2016-2017/2016-11-19 - 19-00 Paris SG 2 - 0 Nantes,2,2 - 44:19,2659600,Penalty,Penalty,val,home,visible
+all_event_002283,france_ligue-1/2016-2017/2016-11-27 - 22-45 Lyon 1 - 2 Paris SG,1,1 - 01:30,90696,Corner,Corner,train,away,visible
+all_event_002284,france_ligue-1/2016-2017/2016-11-27 - 22-45 Lyon 1 - 2 Paris SG,1,1 - 03:23,203801,Direct free-kick,Free kick,train,home,visible
+all_event_002287,france_ligue-1/2016-2017/2016-11-27 - 22-45 Lyon 1 - 2 Paris SG,2,2 - 10:16,616099,Direct free-kick,Free kick,train,away,visible
+all_event_002302,france_ligue-1/2016-2017/2016-11-27 - 22-45 Lyon 1 - 2 Paris SG,1,1 - 29:09,1749240,Penalty,Penalty,train,away,visible
+all_event_002312,france_ligue-1/2016-2017/2016-11-27 - 22-45 Lyon 1 - 2 Paris SG,1,1 - 38:52,2332607,Corner,Corner,train,away,visible
+all_event_002323,france_ligue-1/2016-2017/2016-11-30 - 23-00 Paris SG 2 - 0 Angers,2,2 - 04:50,290766,Direct free-kick,Free kick,train,away,visible
+all_event_002336,france_ligue-1/2016-2017/2016-11-30 - 23-00 Paris SG 2 - 0 Angers,2,2 - 17:38,1058289,Corner,Corner,train,home,visible
+all_event_002340,france_ligue-1/2016-2017/2016-11-30 - 23-00 Paris SG 2 - 0 Angers,2,2 - 20:31,1231720,Penalty,Penalty,train,home,visible
+all_event_002357,france_ligue-1/2016-2017/2016-11-30 - 23-00 Paris SG 2 - 0 Angers,2,2 - 40:03,2403238,Direct free-kick,Free kick,train,away,visible
+all_event_002374,france_ligue-1/2016-2017/2016-12-21 - 22-50 Paris SG 5 - 0 Lorient,2,2 - 17:12,1032600,Penalty,Penalty,train,home,visible
+all_event_002400,france_ligue-1/2016-2017/2017-03-04 - 19-00 Paris SG 1 - 0 Nancy,2,2 - 05:52,352126,Corner,Corner,val,home,visible
+all_event_002414,france_ligue-1/2016-2017/2017-03-04 - 19-00 Paris SG 1 - 0 Nancy,1,1 - 18:02,1082175,Direct free-kick,Free kick,val,away,visible
+all_event_002424,france_ligue-1/2016-2017/2017-03-04 - 19-00 Paris SG 1 - 0 Nancy,1,1 - 26:19,1579768,Direct free-kick,Free kick,val,away,visible
+all_event_002433,france_ligue-1/2016-2017/2017-03-04 - 19-00 Paris SG 1 - 0 Nancy,2,2 - 34:43,2083520,Penalty,Penalty,val,home,visible
+all_event_002435,france_ligue-1/2016-2017/2017-03-04 - 19-00 Paris SG 1 - 0 Nancy,1,1 - 36:00,2160168,Corner,Corner,val,home,visible
+all_event_002454,france_ligue-1/2016-2017/2017-05-06 - 18-00 Paris SG 5 - 0 Bastia,2,2 - 08:32,512854,Corner,Corner,train,away,visible
+all_event_002455,france_ligue-1/2016-2017/2017-05-06 - 18-00 Paris SG 5 - 0 Bastia,2,2 - 08:56,536663,Corner,Corner,train,away,visible
+all_event_002464,france_ligue-1/2016-2017/2017-05-06 - 18-00 Paris SG 5 - 0 Bastia,2,2 - 18:03,1083404,Corner,Corner,train,home,visible
+all_event_002475,france_ligue-1/2016-2017/2017-05-06 - 18-00 Paris SG 5 - 0 Bastia,2,2 - 34:19,2059873,Penalty,Penalty,train,home,visible
+all_event_002480,france_ligue-1/2016-2017/2017-05-06 - 18-00 Paris SG 5 - 0 Bastia,1,1 - 43:48,2628108,Indirect free-kick,Free kick,train,away,visible
+all_event_002483,france_ligue-1/2016-2017/2017-05-20 - 22-00 Paris SG 1 - 1 Caen,1,1 - 07:00,420854,Corner,Corner,train,away,visible
+all_event_002495,france_ligue-1/2016-2017/2017-05-20 - 22-00 Paris SG 1 - 1 Caen,2,2 - 29:49,1789614,Penalty,Penalty,train,away,visible
+all_event_002497,france_ligue-1/2016-2017/2017-05-20 - 22-00 Paris SG 1 - 1 Caen,2,2 - 40:17,2417606,Corner,Corner,train,away,visible
+all_event_002515,germany_bundesliga/2014-2015/2015-02-21 - 17-30 Paderborn 0 - 6 Bayern Munich,2,2 - 17:54,1074583,Penalty,Penalty,train,away,visible
+all_event_002518,germany_bundesliga/2014-2015/2015-02-21 - 17-30 Paderborn 0 - 6 Bayern Munich,1,1 - 19:41,1181534,Indirect free-kick,Free kick,train,away,visible
+all_event_002521,germany_bundesliga/2014-2015/2015-02-21 - 17-30 Paderborn 0 - 6 Bayern Munich,2,2 - 21:13,1273669,Corner,Corner,train,home,visible
+all_event_002544,germany_bundesliga/2014-2015/2015-04-25 - 16-30 Dortmund 2 - 0 Eintracht Frankfurt,1,1 - 09:06,546823,Indirect free-kick,Free kick,train,home,visible
+all_event_002554,germany_bundesliga/2014-2015/2015-04-25 - 16-30 Dortmund 2 - 0 Eintracht Frankfurt,2,2 - 19:18,1158222,Indirect free-kick,Free kick,train,away,visible
+all_event_002557,germany_bundesliga/2014-2015/2015-04-25 - 16-30 Dortmund 2 - 0 Eintracht Frankfurt,2,2 - 20:57,1257249,Indirect free-kick,Free kick,train,away,visible
+all_event_002560,germany_bundesliga/2014-2015/2015-04-25 - 16-30 Dortmund 2 - 0 Eintracht Frankfurt,1,1 - 23:55,1435517,Penalty,Penalty,train,home,visible
+all_event_002570,germany_bundesliga/2014-2015/2015-04-25 - 16-30 Dortmund 2 - 0 Eintracht Frankfurt,2,2 - 35:38,2138986,Corner,Corner,train,home,visible
+all_event_002593,germany_bundesliga/2014-2015/2015-05-09 - 16-30 Bayern Munich 0 - 1 FC Augsburg,1,1 - 14:31,871591,Penalty,Penalty,train,away,visible
+all_event_002595,germany_bundesliga/2014-2015/2015-05-09 - 16-30 Bayern Munich 0 - 1 FC Augsburg,2,2 - 15:47,947254,Corner,Corner,train,home,visible
+all_event_002631,germany_bundesliga/2014-2015/2015-05-16 - 16-30 Wolfsburg 2 - 1 Dortmund,1,1 - 10:27,627691,Penalty,Penalty,train,away,visible
+all_event_002634,germany_bundesliga/2014-2015/2015-05-16 - 16-30 Wolfsburg 2 - 1 Dortmund,2,2 - 17:12,1032608,Direct free-kick,Free kick,train,home,visible
+all_event_002635,germany_bundesliga/2014-2015/2015-05-16 - 16-30 Wolfsburg 2 - 1 Dortmund,2,2 - 17:21,1041270,Indirect free-kick,Free kick,train,away,visible
+all_event_002674,germany_bundesliga/2015-2016/2015-08-22 - 16-30 Hoffenheim 1 - 2 Bayern Munich,1,1 - 08:06,486534,Indirect free-kick,Free kick,train,home,visible
+all_event_002691,germany_bundesliga/2015-2016/2015-08-22 - 16-30 Hoffenheim 1 - 2 Bayern Munich,2,2 - 26:49,1609029,Direct free-kick,Free kick,train,home,visible
+all_event_002693,germany_bundesliga/2015-2016/2015-08-22 - 16-30 Hoffenheim 1 - 2 Bayern Munich,2,2 - 28:16,1696472,Penalty,Penalty,train,home,visible
+all_event_002701,germany_bundesliga/2015-2016/2015-08-22 - 16-30 Hoffenheim 1 - 2 Bayern Munich,2,2 - 36:23,2183860,Indirect free-kick,Free kick,train,home,visible
+all_event_002713,germany_bundesliga/2015-2016/2015-08-29 - 19-30 Bayern Munich 3 - 0 Bayer Leverkusen,2,2 - 04:39,279270,Corner,Corner,test,away,visible
+all_event_002714,germany_bundesliga/2015-2016/2015-08-29 - 19-30 Bayern Munich 3 - 0 Bayer Leverkusen,1,1 - 05:53,353975,Indirect free-kick,Free kick,test,home,visible
+all_event_002720,germany_bundesliga/2015-2016/2015-08-29 - 19-30 Bayern Munich 3 - 0 Bayer Leverkusen,2,2 - 14:30,870240,Penalty,Penalty,test,home,visible
+all_event_002727,germany_bundesliga/2015-2016/2015-08-29 - 19-30 Bayern Munich 3 - 0 Bayer Leverkusen,2,2 - 25:07,1507318,Penalty,Penalty,test,home,visible
+all_event_002738,germany_bundesliga/2015-2016/2015-08-29 - 19-30 Bayern Munich 3 - 0 Bayer Leverkusen,1,1 - 38:43,2323288,Corner,Corner,test,home,visible
+all_event_002745,germany_bundesliga/2015-2016/2015-08-29 - 19-30 Bayern Munich 3 - 0 Bayer Leverkusen,2,2 - 44:51,2691069,Corner,Corner,test,home,visible
+all_event_002751,germany_bundesliga/2015-2016/2015-09-12 - 16-30 Bayern Munich 2 - 1 FC Augsburg,1,1 - 06:32,392314,Corner,Corner,train,home,visible
+all_event_002752,germany_bundesliga/2015-2016/2015-09-12 - 16-30 Bayern Munich 2 - 1 FC Augsburg,2,2 - 06:38,398110,Corner,Corner,train,home,visible
+all_event_002760,germany_bundesliga/2015-2016/2015-09-12 - 16-30 Bayern Munich 2 - 1 FC Augsburg,1,1 - 27:58,1678309,Corner,Corner,train,home,visible
+all_event_002761,germany_bundesliga/2015-2016/2015-09-12 - 16-30 Bayern Munich 2 - 1 FC Augsburg,1,1 - 29:46,1786581,Corner,Corner,train,home,visible
+all_event_002771,germany_bundesliga/2015-2016/2015-09-12 - 16-30 Bayern Munich 2 - 1 FC Augsburg,2,2 - 44:01,2641440,Penalty,Penalty,train,home,visible
+all_event_002780,germany_bundesliga/2015-2016/2015-09-20 - 18-30 Dortmund 3 - 0 Bayer Leverkusen,1,1 - 13:30,810341,Corner,Corner,train,home,visible
+all_event_002787,germany_bundesliga/2015-2016/2015-09-20 - 18-30 Dortmund 3 - 0 Bayer Leverkusen,2,2 - 26:18,1578758,Direct free-kick,Free kick,train,home,visible
+all_event_002789,germany_bundesliga/2015-2016/2015-09-20 - 18-30 Dortmund 3 - 0 Bayer Leverkusen,1,1 - 27:45,1665086,Corner,Corner,train,away,visible
+all_event_002790,germany_bundesliga/2015-2016/2015-09-20 - 18-30 Dortmund 3 - 0 Bayer Leverkusen,2,2 - 28:11,1691720,Penalty,Penalty,train,home,visible
+all_event_002804,germany_bundesliga/2015-2016/2015-09-20 - 18-30 Dortmund 3 - 0 Bayer Leverkusen,2,2 - 42:30,2550727,Indirect free-kick,Free kick,train,home,visible
+all_event_002814,germany_bundesliga/2015-2016/2015-09-26 - 16-30 1. FSV Mainz 05 0 - 3 Bayern Munich,2,2 - 11:25,685408,Direct free-kick,Free kick,train,away,visible
+all_event_002820,germany_bundesliga/2015-2016/2015-09-26 - 16-30 1. FSV Mainz 05 0 - 3 Bayern Munich,1,1 - 20:09,1209407,Penalty,Penalty,train,away,visible
+all_event_002840,germany_bundesliga/2015-2016/2015-09-26 - 16-30 1. FSV Mainz 05 0 - 3 Bayern Munich,1,1 - 42:13,2533607,Indirect free-kick,Free kick,train,home,visible
+all_event_002860,germany_bundesliga/2015-2016/2015-10-04 - 18-30 Bayern Munich 5 - 1 Dortmund,2,2 - 23:17,1397484,Indirect free-kick,Free kick,val,away,visible
+all_event_002864,germany_bundesliga/2015-2016/2015-10-04 - 18-30 Bayern Munich 5 - 1 Dortmund,1,1 - 31:04,1864776,Corner,Corner,val,home,visible
+all_event_002867,germany_bundesliga/2015-2016/2015-10-04 - 18-30 Bayern Munich 5 - 1 Dortmund,1,1 - 34:00,2040442,Penalty,Penalty,val,home,visible
+all_event_002873,germany_bundesliga/2015-2016/2015-10-04 - 18-30 Bayern Munich 5 - 1 Dortmund,1,1 - 37:40,2260196,Indirect free-kick,Free kick,val,away,visible
+all_event_002875,germany_bundesliga/2015-2016/2015-10-04 - 18-30 Bayern Munich 5 - 1 Dortmund,2,2 - 41:56,2516145,Indirect free-kick,Free kick,val,home,visible
+all_event_002882,germany_bundesliga/2015-2016/2015-10-24 - 16-30 Bayern Munich 4 - 0 FC Koln,1,1 - 05:09,309315,Indirect free-kick,Free kick,train,home,visible
+all_event_002895,germany_bundesliga/2015-2016/2015-10-24 - 16-30 Bayern Munich 4 - 0 FC Koln,2,2 - 31:45,1905200,Penalty,Penalty,train,home,visible
+all_event_002904,italy_serie-a/2014-2015/2015-04-11 - 21-45 Verona 0 - 3 Inter,2,2 - 04:10,250737,Indirect free-kick,Free kick,val,home,visible
+all_event_002909,italy_serie-a/2014-2015/2015-04-11 - 21-45 Verona 0 - 3 Inter,2,2 - 12:41,761638,Corner,Corner,val,away,visible
+all_event_002919,italy_serie-a/2014-2015/2015-04-11 - 21-45 Verona 0 - 3 Inter,2,2 - 31:30,1890800,Penalty,Penalty,val,home,visible
+all_event_002927,italy_serie-a/2014-2015/2015-04-11 - 21-45 Verona 0 - 3 Inter,2,2 - 45:13,2713881,Indirect free-kick,Free kick,val,away,visible
+all_event_002946,italy_serie-a/2014-2015/2015-04-29 - 21-45 Juventus 3 - 2 Fiorentina,2,2 - 21:06,1266965,Penalty,Penalty,val,away,visible
+all_event_002959,italy_serie-a/2014-2015/2015-04-29 - 21-45 Juventus 3 - 2 Fiorentina,1,1 - 32:33,1953602,Penalty,Penalty,val,away,visible
+all_event_002970,italy_serie-a/2014-2015/2015-04-29 - 21-45 Juventus 3 - 2 Fiorentina,1,1 - 41:39,2499957,Corner,Corner,val,away,visible
+all_event_002976,italy_serie-a/2014-2015/2015-05-03 - 21-45 Napoli 3 - 0 AC Milan,1,1 - 02:59,179365,Penalty,Penalty,val,home,visible
+all_event_002987,italy_serie-a/2014-2015/2015-05-03 - 21-45 Napoli 3 - 0 AC Milan,2,2 - 13:41,821103,Corner,Corner,val,home,visible
+all_event_002998,italy_serie-a/2014-2015/2015-05-03 - 21-45 Napoli 3 - 0 AC Milan,1,1 - 24:48,1488686,Indirect free-kick,Free kick,val,away,visible
+all_event_002999,italy_serie-a/2014-2015/2015-05-03 - 21-45 Napoli 3 - 0 AC Milan,1,1 - 25:25,1525753,Corner,Corner,val,away,visible
+all_event_003004,italy_serie-a/2014-2015/2015-05-03 - 21-45 Napoli 3 - 0 AC Milan,2,2 - 37:38,2258934,Direct free-kick,Free kick,val,home,visible
+all_event_003006,italy_serie-a/2014-2015/2015-05-03 - 21-45 Napoli 3 - 0 AC Milan,2,2 - 40:17,2417037,Indirect free-kick,Free kick,val,away,visible
+all_event_003023,italy_serie-a/2014-2015/2015-05-10 - 21-45 Lazio 1 - 2 Inter,2,2 - 17:57,1077520,Penalty,Penalty,train,away,visible
+all_event_003046,italy_serie-a/2014-2015/2015-05-10 - 21-45 Lazio 1 - 2 Inter,1,1 - 43:54,2634623,Corner,Corner,train,away,visible
+all_event_003052,italy_serie-a/2014-2015/2015-05-16 - 19-00 Inter 1 - 2 Juventus,1,1 - 01:43,103205,Corner,Corner,test,home,visible
+all_event_003088,italy_serie-a/2014-2015/2015-05-16 - 19-00 Inter 1 - 2 Juventus,1,1 - 41:53,2513724,Penalty,Penalty,test,away,visible
+all_event_003103,italy_serie-a/2015-2016/2015-09-20 - 16-00 Genoa 0 - 2 Juventus,1,1 - 12:28,748301,Indirect free-kick,Free kick,test,home,visible
+all_event_003105,italy_serie-a/2015-2016/2015-09-20 - 16-00 Genoa 0 - 2 Juventus,2,2 - 14:35,875318,Penalty,Penalty,test,away,visible
+all_event_003142,italy_serie-a/2015-2016/2015-09-27 - 21-45 Inter 1 - 4 Fiorentina,1,1 - 03:22,202658,Penalty,Penalty,train,away,visible
+all_event_003179,italy_serie-a/2016-2017/2016-08-20 - 19-00 AS Roma 4 - 0 Udinese,2,2 - 06:52,412132,Corner,Corner,val,home,visible
+all_event_003188,italy_serie-a/2016-2017/2016-08-20 - 19-00 AS Roma 4 - 0 Udinese,2,2 - 19:05,1145800,Penalty,Penalty,val,home,visible
+all_event_003191,italy_serie-a/2016-2017/2016-08-20 - 19-00 AS Roma 4 - 0 Udinese,2,2 - 23:02,1382142,Direct free-kick,Free kick,val,home,visible
+all_event_003199,italy_serie-a/2016-2017/2016-08-20 - 19-00 AS Roma 4 - 0 Udinese,2,2 - 29:55,1795840,Penalty,Penalty,val,home,visible
+all_event_003215,italy_serie-a/2016-2017/2016-08-28 - 21-45 Cagliari 2 - 2 AS Roma,1,1 - 05:35,335690,Penalty,Penalty,train,away,visible
+all_event_003259,italy_serie-a/2016-2017/2016-09-20 - 21-45 AC Milan 2 - 0 Lazio,2,2 - 12:15,735931,Indirect free-kick,Free kick,test,home,visible
+all_event_003269,italy_serie-a/2016-2017/2016-09-20 - 21-45 AC Milan 2 - 0 Lazio,2,2 - 28:08,1688378,Penalty,Penalty,test,home,visible
+all_event_003270,italy_serie-a/2016-2017/2016-09-20 - 21-45 AC Milan 2 - 0 Lazio,2,2 - 29:55,1795789,Indirect free-kick,Free kick,test,away,visible
+all_event_003294,italy_serie-a/2016-2017/2016-09-21 - 21-45 AS Roma 4 - 0 Crotone,2,2 - 14:30,870996,Penalty,Penalty,train,away,visible
+all_event_003326,italy_serie-a/2016-2017/2016-09-25 - 13-30 Torino 3 - 1 AS Roma,2,2 - 07:00,420893,Penalty,Penalty,train,home,visible
+all_event_003327,italy_serie-a/2016-2017/2016-09-25 - 13-30 Torino 3 - 1 AS Roma,2,2 - 09:39,579635,Penalty,Penalty,train,away,visible
+all_event_003333,italy_serie-a/2016-2017/2016-09-25 - 13-30 Torino 3 - 1 AS Roma,1,1 - 13:54,834597,Corner,Corner,train,away,visible
+all_event_003337,italy_serie-a/2016-2017/2016-09-25 - 13-30 Torino 3 - 1 AS Roma,1,1 - 17:07,1027822,Indirect free-kick,Free kick,train,away,visible
+all_event_003380,italy_serie-a/2016-2017/2016-09-25 - 21-45 Fiorentina 0 - 0 AC Milan,1,1 - 22:46,1366143,Penalty,Penalty,train,home,visible
+all_event_003402,italy_serie-a/2016-2017/2016-10-02 - 19-00 AC Milan 4 - 3 Sassuolo,2,2 - 08:37,517600,Corner,Corner,train,away,visible
+all_event_003408,italy_serie-a/2016-2017/2016-10-02 - 19-00 AC Milan 4 - 3 Sassuolo,1,1 - 23:14,1394361,Indirect free-kick,Free kick,train,home,visible
+all_event_003409,italy_serie-a/2016-2017/2016-10-02 - 19-00 AC Milan 4 - 3 Sassuolo,2,2 - 23:40,1420099,Penalty,Penalty,train,home,visible
+all_event_003452,italy_serie-a/2016-2017/2016-10-26 - 21-45 Sassuolo 1 - 3 AS Roma,2,2 - 30:27,1827687,Penalty,Penalty,val,away,visible
+all_event_003454,italy_serie-a/2016-2017/2016-10-26 - 21-45 Sassuolo 1 - 3 AS Roma,1,1 - 34:17,2057450,Corner,Corner,val,away,visible
+all_event_003461,italy_serie-a/2016-2017/2016-10-26 - 21-45 Sassuolo 1 - 3 AS Roma,1,1 - 40:20,2420155,Indirect free-kick,Free kick,val,home,visible
+all_event_003465,italy_serie-a/2016-2017/2016-10-26 - 21-45 Sassuolo 1 - 3 AS Roma,2,2 - 44:11,2651150,Corner,Corner,val,home,visible
+all_event_003478,italy_serie-a/2016-2017/2016-11-20 - 17-00 Atalanta 2 - 1 AS Roma,1,1 - 13:55,835335,Corner,Corner,train,away,visible
+all_event_003489,italy_serie-a/2016-2017/2016-11-20 - 17-00 Atalanta 2 - 1 AS Roma,1,1 - 23:42,1422355,Indirect free-kick,Free kick,train,home,visible
+all_event_003497,italy_serie-a/2016-2017/2016-11-20 - 17-00 Atalanta 2 - 1 AS Roma,2,2 - 30:28,1828945,Corner,Corner,train,home,visible
+all_event_003507,italy_serie-a/2016-2017/2016-11-20 - 17-00 Atalanta 2 - 1 AS Roma,1,1 - 39:35,2375019,Penalty,Penalty,train,away,visible
+all_event_003510,italy_serie-a/2016-2017/2016-11-20 - 17-00 Atalanta 2 - 1 AS Roma,1,1 - 44:50,2690291,Corner,Corner,train,away,visible
+all_event_003511,italy_serie-a/2016-2017/2016-11-20 - 17-00 Atalanta 2 - 1 AS Roma,2,2 - 44:54,2694788,Penalty,Penalty,train,home,visible
+all_event_003512,italy_serie-a/2016-2017/2016-11-20 - 17-00 Atalanta 2 - 1 AS Roma,2,2 - 46:17,2777210,Corner,Corner,train,away,visible
+all_event_003540,italy_serie-a/2016-2017/2016-11-27 - 22-45 AS Roma 3 - 2 Pescara,1,1 - 22:18,1338764,Indirect free-kick,Free kick,train,home,visible
+all_event_003543,italy_serie-a/2016-2017/2016-11-27 - 22-45 AS Roma 3 - 2 Pescara,2,2 - 25:01,1501667,Penalty,Penalty,train,home,visible
+all_event_003547,italy_serie-a/2016-2017/2016-11-27 - 22-45 AS Roma 3 - 2 Pescara,1,1 - 27:51,1671111,Corner,Corner,train,home,visible
+all_event_003552,italy_serie-a/2016-2017/2016-11-27 - 22-45 AS Roma 3 - 2 Pescara,2,2 - 30:35,1835846,Corner,Corner,train,home,visible
+all_event_003570,italy_serie-a/2016-2017/2016-11-27 - 22-45 AS Roma 3 - 2 Pescara,2,2 - 44:06,2646349,Corner,Corner,train,away,visible
+all_event_003573,italy_serie-a/2016-2017/2016-12-04 - 14-30 AC Milan 2 - 1 Crotone,2,2 - 00:47,47605,Indirect free-kick,Free kick,train,home,visible
+all_event_003580,italy_serie-a/2016-2017/2016-12-04 - 14-30 AC Milan 2 - 1 Crotone,2,2 - 07:40,460751,Penalty,Penalty,train,home,visible
+all_event_003593,italy_serie-a/2016-2017/2016-12-04 - 14-30 AC Milan 2 - 1 Crotone,2,2 - 16:46,1006788,Indirect free-kick,Free kick,train,home,visible
+all_event_003595,italy_serie-a/2016-2017/2016-12-04 - 14-30 AC Milan 2 - 1 Crotone,2,2 - 17:39,1059130,Indirect free-kick,Free kick,train,away,visible
+all_event_003598,italy_serie-a/2016-2017/2016-12-04 - 14-30 AC Milan 2 - 1 Crotone,2,2 - 20:10,1210588,Indirect free-kick,Free kick,train,away,visible
+all_event_003599,italy_serie-a/2016-2017/2016-12-04 - 14-30 AC Milan 2 - 1 Crotone,2,2 - 20:30,1230381,Indirect free-kick,Free kick,train,home,visible
+all_event_003606,italy_serie-a/2016-2017/2016-12-04 - 14-30 AC Milan 2 - 1 Crotone,2,2 - 26:54,1614709,Corner,Corner,train,home,visible
+all_event_003622,italy_serie-a/2016-2017/2016-12-04 - 14-30 AC Milan 2 - 1 Crotone,2,2 - 40:40,2440075,Direct free-kick,Free kick,train,home,visible
+all_event_003631,italy_serie-a/2016-2017/2016-12-12 - 23-00 AS Roma 1 - 0 AC Milan,1,1 - 04:45,285968,Corner,Corner,train,home,visible
+all_event_003634,italy_serie-a/2016-2017/2016-12-12 - 23-00 AS Roma 1 - 0 AC Milan,2,2 - 06:33,393596,Indirect free-kick,Free kick,train,home,visible
+all_event_003655,italy_serie-a/2016-2017/2016-12-12 - 23-00 AS Roma 1 - 0 AC Milan,1,1 - 26:47,1607304,Penalty,Penalty,train,away,visible
+all_event_003657,italy_serie-a/2016-2017/2016-12-12 - 23-00 AS Roma 1 - 0 AC Milan,2,2 - 27:46,1666327,Indirect free-kick,Free kick,train,home,visible
+all_event_003671,italy_serie-a/2016-2017/2016-12-12 - 23-00 AS Roma 1 - 0 AC Milan,2,2 - 40:18,2418540,Corner,Corner,train,away,visible
+all_event_003673,italy_serie-a/2016-2017/2016-12-12 - 23-00 AS Roma 1 - 0 AC Milan,2,2 - 42:21,2541255,Indirect free-kick,Free kick,train,away,visible
+all_event_003682,italy_serie-a/2016-2017/2016-12-22 - 22-45 AS Roma 3 - 1 Chievo,1,1 - 11:51,711516,Corner,Corner,test,home,visible
+all_event_003684,italy_serie-a/2016-2017/2016-12-22 - 22-45 AS Roma 3 - 1 Chievo,1,1 - 12:49,769339,Indirect free-kick,Free kick,test,away,visible
+all_event_003710,italy_serie-a/2016-2017/2016-12-22 - 22-45 AS Roma 3 - 1 Chievo,2,2 - 47:02,2822513,Penalty,Penalty,test,home,visible
+all_event_003723,italy_serie-a/2016-2017/2017-01-15 - 17-00 Napoli 3 - 1 Pescara,1,1 - 18:28,1108155,Direct free-kick,Free kick,test,home,visible
+all_event_003750,italy_serie-a/2016-2017/2017-01-15 - 17-00 Napoli 3 - 1 Pescara,2,2 - 48:42,2922411,Penalty,Penalty,test,away,visible
+all_event_003764,italy_serie-a/2016-2017/2017-01-15 - 17-00 Udinese 0 - 1 AS Roma,1,1 - 15:05,905165,Indirect free-kick,Free kick,train,away,visible
+all_event_003766,italy_serie-a/2016-2017/2017-01-15 - 17-00 Udinese 0 - 1 AS Roma,1,1 - 17:28,1048818,Penalty,Penalty,train,away,visible
+all_event_003793,italy_serie-a/2016-2017/2017-01-15 - 17-00 Udinese 0 - 1 AS Roma,2,2 - 43:41,2621121,Corner,Corner,train,away,visible
+all_event_003810,italy_serie-a/2016-2017/2017-02-04 - 22-45 Bologna 1 - 7 Napoli,1,1 - 25:04,1504517,Penalty,Penalty,test,home,visible
+all_event_003841,italy_serie-a/2016-2017/2017-02-12 - 14-30 Crotone 0 - 2 AS Roma,1,1 - 16:43,1003824,Penalty,Penalty,train,away,visible
+all_event_003879,italy_serie-a/2016-2017/2017-02-26 - 22-45 Inter 1 - 3 AS Roma,1,1 - 17:23,1043970,Direct free-kick,Free kick,train,away,visible
+all_event_003882,italy_serie-a/2016-2017/2017-02-26 - 22-45 Inter 1 - 3 AS Roma,1,1 - 22:00,1320061,Indirect free-kick,Free kick,train,home,visible
+all_event_003892,italy_serie-a/2016-2017/2017-02-26 - 22-45 Inter 1 - 3 AS Roma,2,2 - 30:58,1858653,Indirect free-kick,Free kick,train,home,visible
+all_event_003901,italy_serie-a/2016-2017/2017-02-26 - 22-45 Inter 1 - 3 AS Roma,2,2 - 39:56,2396312,Penalty,Penalty,train,away,visible
+all_event_003903,italy_serie-a/2016-2017/2017-02-26 - 22-45 Inter 1 - 3 AS Roma,1,1 - 41:10,2470912,Corner,Corner,train,home,visible
+all_event_003912,italy_serie-a/2016-2017/2017-03-12 - 17-00 Napoli 3 - 0 Crotone,2,2 - 10:28,628435,Indirect free-kick,Free kick,val,home,visible
+all_event_003919,italy_serie-a/2016-2017/2017-03-12 - 17-00 Napoli 3 - 0 Crotone,2,2 - 20:07,1207437,Penalty,Penalty,val,home,visible
+all_event_003924,italy_serie-a/2016-2017/2017-03-12 - 17-00 Napoli 3 - 0 Crotone,1,1 - 30:53,1853342,Penalty,Penalty,val,home,visible
+all_event_003930,italy_serie-a/2016-2017/2017-03-12 - 17-00 Napoli 3 - 0 Crotone,2,2 - 40:24,2424672,Corner,Corner,val,home,visible
+all_event_003943,italy_serie-a/2016-2017/2017-03-19 - 14-30 Empoli 2 - 3 Napoli,1,1 - 06:38,398908,Penalty,Penalty,train,away,visible
+all_event_003960,italy_serie-a/2016-2017/2017-03-19 - 14-30 Empoli 2 - 3 Napoli,2,2 - 24:19,1459727,Direct free-kick,Free kick,train,home,visible
+all_event_003971,italy_serie-a/2016-2017/2017-03-19 - 14-30 Empoli 2 - 3 Napoli,2,2 - 36:39,2199754,Penalty,Penalty,train,home,visible
+all_event_003972,italy_serie-a/2016-2017/2017-03-19 - 14-30 Empoli 2 - 3 Napoli,1,1 - 37:28,2248347,Penalty,Penalty,train,away,visible
+all_event_003975,italy_serie-a/2016-2017/2017-03-19 - 14-30 Empoli 2 - 3 Napoli,2,2 - 40:56,2456747,Indirect free-kick,Free kick,train,home,visible
+all_event_004011,italy_serie-a/2016-2017/2017-04-30 - 13-30 AS Roma 1 - 3 Lazio,1,1 - 44:53,2693952,Penalty,Penalty,train,home,visible
+all_event_004016,italy_serie-a/2016-2017/2017-05-07 - 21-45 AC Milan 1 - 4 AS Roma,2,2 - 01:09,69055,Corner,Corner,train,home,visible
+all_event_004036,italy_serie-a/2016-2017/2017-05-07 - 21-45 AC Milan 1 - 4 AS Roma,2,2 - 26:57,1617625,Indirect free-kick,Free kick,train,home,visible
+all_event_004047,italy_serie-a/2016-2017/2017-05-07 - 21-45 AC Milan 1 - 4 AS Roma,2,2 - 41:18,2478208,Penalty,Penalty,train,away,visible
+all_event_004059,spain_laliga/2014-2015/2015-04-18 - 21-00 Real Madrid 3 - 1 Malaga,1,1 - 07:47,467045,Indirect free-kick,Free kick,train,away,visible
+all_event_004074,spain_laliga/2014-2015/2015-04-18 - 21-00 Real Madrid 3 - 1 Malaga,2,2 - 21:25,1285240,Penalty,Penalty,train,home,visible
+all_event_004087,spain_laliga/2014-2015/2015-04-18 - 21-00 Real Madrid 3 - 1 Malaga,2,2 - 36:56,2216573,Indirect free-kick,Free kick,train,home,visible
+all_event_004101,spain_laliga/2014-2015/2015-04-28 - 21-00 Barcelona 6 - 0 Getafe,1,1 - 08:44,524727,Penalty,Penalty,train,home,visible
+all_event_004103,spain_laliga/2014-2015/2015-04-28 - 21-00 Barcelona 6 - 0 Getafe,2,2 - 10:19,619120,Corner,Corner,train,away,visible
+all_event_004107,spain_laliga/2014-2015/2015-04-28 - 21-00 Barcelona 6 - 0 Getafe,2,2 - 17:35,1055421,Indirect free-kick,Free kick,train,away,visible
+all_event_004116,spain_laliga/2014-2015/2015-04-28 - 21-00 Barcelona 6 - 0 Getafe,1,1 - 31:11,1871090,Indirect free-kick,Free kick,train,away,visible
+all_event_004121,spain_laliga/2014-2015/2015-04-28 - 21-00 Barcelona 6 - 0 Getafe,2,2 - 36:23,2183857,Corner,Corner,train,away,visible
+all_event_004126,spain_laliga/2014-2015/2015-04-28 - 21-00 Barcelona 6 - 0 Getafe,2,2 - 43:50,2630443,Corner,Corner,train,away,visible
+all_event_004130,spain_laliga/2014-2015/2015-05-02 - 17-00 Cordoba 0 - 8 Barcelona,2,2 - 05:29,329135,Corner,Corner,train,away,visible
+all_event_004143,spain_laliga/2014-2015/2015-05-02 - 17-00 Cordoba 0 - 8 Barcelona,2,2 - 17:18,1038961,Corner,Corner,train,home,visible
+all_event_004150,spain_laliga/2014-2015/2015-05-02 - 17-00 Cordoba 0 - 8 Barcelona,2,2 - 39:15,2355761,Penalty,Penalty,train,away,visible
+all_event_004160,spain_laliga/2014-2015/2015-05-02 - 21-00 Sevilla 2 - 3 Real Madrid,1,1 - 01:55,115024,Direct free-kick,Free kick,train,away,visible
+all_event_004187,spain_laliga/2014-2015/2015-05-02 - 21-00 Sevilla 2 - 3 Real Madrid,2,2 - 40:02,2402386,Corner,Corner,train,home,visible
+all_event_004193,spain_laliga/2014-2015/2015-05-02 - 21-00 Sevilla 2 - 3 Real Madrid,1,1 - 46:23,2783162,Penalty,Penalty,train,home,visible
+all_event_004195,spain_laliga/2014-2015/2015-05-09 - 21-00 Real Madrid 2 - 2 Valencia,1,1 - 00:40,40374,Corner,Corner,train,away,visible
+all_event_004199,spain_laliga/2014-2015/2015-05-09 - 21-00 Real Madrid 2 - 2 Valencia,1,1 - 04:08,248482,Corner,Corner,train,away,visible
+all_event_004204,spain_laliga/2014-2015/2015-05-09 - 21-00 Real Madrid 2 - 2 Valencia,2,2 - 06:24,384960,Corner,Corner,train,home,visible
+all_event_004226,spain_laliga/2014-2015/2015-05-09 - 21-00 Real Madrid 2 - 2 Valencia,2,2 - 27:45,1665089,Direct free-kick,Free kick,train,home,visible
+all_event_004232,spain_laliga/2014-2015/2015-05-09 - 21-00 Real Madrid 2 - 2 Valencia,2,2 - 34:01,2041299,Corner,Corner,train,away,visible
+all_event_004246,spain_laliga/2014-2015/2015-05-09 - 21-00 Real Madrid 2 - 2 Valencia,1,1 - 46:08,2768040,Penalty,Penalty,train,home,visible
+all_event_004248,spain_laliga/2014-2015/2015-05-23 - 21-30 Real Madrid 7 - 3 Getafe,1,1 - 03:33,213541,Corner,Corner,train,home,visible
+all_event_004255,spain_laliga/2014-2015/2015-05-23 - 21-30 Real Madrid 7 - 3 Getafe,2,2 - 18:14,1094312,Corner,Corner,train,away,visible
+all_event_004275,spain_laliga/2014-2015/2015-05-23 - 21-30 Real Madrid 7 - 3 Getafe,1,1 - 33:54,2034731,Penalty,Penalty,train,home,visible
+all_event_004282,spain_laliga/2014-2015/2015-05-23 - 21-30 Real Madrid 7 - 3 Getafe,1,1 - 40:51,2451185,Direct free-kick,Free kick,train,away,visible
+all_event_004287,spain_laliga/2014-2015/2015-05-23 - 21-30 Real Madrid 7 - 3 Getafe,2,2 - 44:21,2661082,Corner,Corner,train,away,visible
+all_event_004294,spain_laliga/2015-2016/2015-08-29 - 23-30 Real Madrid 5 - 0 Betis,2,2 - 07:25,445879,Corner,Corner,test,home,visible
+all_event_004300,spain_laliga/2015-2016/2015-08-29 - 23-30 Real Madrid 5 - 0 Betis,2,2 - 15:31,931166,Penalty,Penalty,test,away,visible
+all_event_004303,spain_laliga/2015-2016/2015-08-29 - 23-30 Real Madrid 5 - 0 Betis,1,1 - 18:26,1106125,Indirect free-kick,Free kick,test,away,visible
+all_event_004317,spain_laliga/2015-2016/2015-08-29 - 23-30 Real Madrid 5 - 0 Betis,2,2 - 34:08,2048807,Direct free-kick,Free kick,test,home,visible
+all_event_004325,spain_laliga/2015-2016/2015-08-29 - 23-30 Real Madrid 5 - 0 Betis,2,2 - 42:09,2529664,Corner,Corner,test,home,visible
+all_event_004334,spain_laliga/2015-2016/2015-09-12 - 17-00 Espanyol 0 - 6 Real Madrid,1,1 - 02:42,162525,Corner,Corner,train,home,visible
+all_event_004348,spain_laliga/2015-2016/2015-09-12 - 17-00 Espanyol 0 - 6 Real Madrid,1,1 - 16:34,994023,Penalty,Penalty,train,away,visible
+all_event_004389,spain_laliga/2015-2016/2015-09-26 - 17-00 Barcelona 2 - 1 Las Palmas,2,2 - 20:57,1257781,Penalty,Penalty,train,home,visible
+all_event_004398,spain_laliga/2015-2016/2015-09-26 - 17-00 Barcelona 2 - 1 Las Palmas,2,2 - 31:00,1860389,Corner,Corner,train,away,visible
+all_event_004430,spain_laliga/2015-2016/2015-10-04 - 21-30 Atl. Madrid 1 - 1 Real Madrid,1,1 - 21:46,1306120,Penalty,Penalty,train,home,visible
+all_event_004441,spain_laliga/2015-2016/2015-10-04 - 21-30 Atl. Madrid 1 - 1 Real Madrid,2,2 - 35:39,2139668,Indirect free-kick,Free kick,train,home,visible
+all_event_004451,spain_laliga/2015-2016/2015-11-08 - 18-00 Barcelona 3 - 0 Villarreal,1,1 - 01:07,67581,Indirect free-kick,Free kick,test,home,visible
+all_event_004458,spain_laliga/2015-2016/2015-11-08 - 18-00 Barcelona 3 - 0 Villarreal,2,2 - 06:03,363217,Indirect free-kick,Free kick,test,away,visible
+all_event_004465,spain_laliga/2015-2016/2015-11-08 - 18-00 Barcelona 3 - 0 Villarreal,1,1 - 13:34,814351,Indirect free-kick,Free kick,test,away,visible
+all_event_004481,spain_laliga/2015-2016/2015-11-08 - 18-00 Barcelona 3 - 0 Villarreal,2,2 - 24:42,1482160,Penalty,Penalty,test,home,visible
+all_event_004496,spain_laliga/2015-2016/2015-11-08 - 18-00 Barcelona 3 - 0 Villarreal,2,2 - 43:20,2600554,Indirect free-kick,Free kick,test,home,visible
+all_event_004527,spain_laliga/2015-2016/2015-11-29 - 18-00 Eibar 0 - 2 Real Madrid,2,2 - 31:53,1913178,Direct free-kick,Free kick,val,home,visible
+all_event_004530,spain_laliga/2015-2016/2015-11-29 - 18-00 Eibar 0 - 2 Real Madrid,2,2 - 36:32,2192840,Penalty,Penalty,val,away,visible
+all_event_004540,spain_laliga/2015-2016/2015-12-20 - 18-00 Real Madrid 1 - 0 Rayo Vallecano,1,1 - 01:47,107829,Corner,Corner,test,away,visible
+all_event_004550,spain_laliga/2015-2016/2015-12-20 - 18-00 Real Madrid 1 - 0 Rayo Vallecano,2,2 - 14:26,866681,Indirect free-kick,Free kick,test,away,visible
+all_event_004559,spain_laliga/2015-2016/2015-12-20 - 18-00 Real Madrid 1 - 0 Rayo Vallecano,2,2 - 22:25,1345360,Corner,Corner,test,home,visible
+all_event_004564,spain_laliga/2015-2016/2015-12-20 - 18-00 Real Madrid 1 - 0 Rayo Vallecano,1,1 - 29:23,1763244,Penalty,Penalty,test,home,visible
+all_event_004566,spain_laliga/2015-2016/2015-12-20 - 18-00 Real Madrid 1 - 0 Rayo Vallecano,1,1 - 31:31,1891830,Indirect free-kick,Free kick,test,home,visible
+all_event_004602,spain_laliga/2015-2016/2015-12-30 - 18-00 Real Madrid 3 - 1 Real Sociedad,1,1 - 23:09,1389920,Penalty,Penalty,train,home,visible
+all_event_004610,spain_laliga/2015-2016/2015-12-30 - 18-00 Real Madrid 3 - 1 Real Sociedad,1,1 - 32:16,1936789,Indirect free-kick,Free kick,train,home,visible
+all_event_004611,spain_laliga/2015-2016/2015-12-30 - 18-00 Real Madrid 3 - 1 Real Sociedad,2,2 - 32:26,1946871,Corner,Corner,train,home,visible
+all_event_004615,spain_laliga/2015-2016/2015-12-30 - 18-00 Real Madrid 3 - 1 Real Sociedad,1,1 - 41:42,2502680,Penalty,Penalty,train,home,visible
+all_event_004651,spain_laliga/2015-2016/2016-01-03 - 22-30 Valencia 2 - 2 Real Madrid,2,2 - 40:26,2426307,Indirect free-kick,Free kick,val,away,visible
+all_event_004660,spain_laliga/2015-2016/2016-01-03 - 22-30 Valencia 2 - 2 Real Madrid,1,1 - 45:09,2709587,Penalty,Penalty,val,home,visible
+all_event_004670,spain_laliga/2015-2016/2016-01-31 - 22-30 Real Madrid 6 - 0 Espanyol,1,1 - 11:07,667552,Penalty,Penalty,train,home,visible
+all_event_004674,spain_laliga/2015-2016/2016-01-31 - 22-30 Real Madrid 6 - 0 Espanyol,2,2 - 15:23,923263,Indirect free-kick,Free kick,train,away,visible
+all_event_004690,spain_laliga/2015-2016/2016-01-31 - 22-30 Real Madrid 6 - 0 Espanyol,2,2 - 29:53,1793549,Corner,Corner,train,away,visible
+all_event_004702,spain_laliga/2015-2016/2016-01-31 - 22-30 Real Madrid 6 - 0 Espanyol,1,1 - 40:55,2455200,Corner,Corner,train,home,visible
+all_event_004743,spain_laliga/2015-2016/2016-02-21 - 18-00 Malaga 1 - 1 Real Madrid,1,1 - 35:20,2120120,Penalty,Penalty,val,away,visible
+all_event_004760,spain_laliga/2015-2016/2016-03-02 - 23-00 Levante 1 - 3 Real Madrid,1,1 - 09:00,540428,Corner,Corner,train,away,visible
+all_event_004769,spain_laliga/2015-2016/2016-03-02 - 23-00 Levante 1 - 3 Real Madrid,1,1 - 22:25,1345588,Indirect free-kick,Free kick,train,away,visible
+all_event_004774,spain_laliga/2015-2016/2016-03-02 - 23-00 Levante 1 - 3 Real Madrid,1,1 - 30:05,1805296,Corner,Corner,train,home,visible
+all_event_004778,spain_laliga/2015-2016/2016-03-02 - 23-00 Levante 1 - 3 Real Madrid,1,1 - 33:36,2016264,Penalty,Penalty,train,away,visible
+all_event_004798,spain_laliga/2015-2016/2016-03-20 - 22-30 Real Madrid 4 - 0 Sevilla,2,2 - 12:24,744600,Penalty,Penalty,test,home,visible
+all_event_004811,spain_laliga/2015-2016/2016-03-20 - 22-30 Real Madrid 4 - 0 Sevilla,1,1 - 26:33,1593920,Penalty,Penalty,test,away,visible
+all_event_004824,spain_laliga/2015-2016/2016-03-20 - 22-30 Real Madrid 4 - 0 Sevilla,1,1 - 39:46,2386949,Indirect free-kick,Free kick,test,home,visible
+all_event_004831,spain_laliga/2016-2017/2016-09-17 - 14-00 Leganes 1 - 5 Barcelona,1,1 - 06:43,403200,Indirect free-kick,Free kick,train,away,visible
+all_event_004835,spain_laliga/2016-2017/2016-09-17 - 14-00 Leganes 1 - 5 Barcelona,2,2 - 09:26,566277,Penalty,Penalty,train,away,visible
+all_event_004843,spain_laliga/2016-2017/2016-09-17 - 14-00 Leganes 1 - 5 Barcelona,1,1 - 20:55,1255540,Indirect free-kick,Free kick,train,away,visible
+all_event_004865,spain_laliga/2016-2017/2016-09-17 - 14-00 Leganes 1 - 5 Barcelona,2,2 - 39:45,2385237,Corner,Corner,train,home,visible
+all_event_004868,spain_laliga/2016-2017/2016-09-21 - 21-00 Real Madrid 1 - 1 Villarreal,2,2 - 01:55,115397,Direct free-kick,Free kick,train,home,visible
+all_event_004875,spain_laliga/2016-2017/2016-09-21 - 21-00 Real Madrid 1 - 1 Villarreal,1,1 - 09:58,598407,Corner,Corner,train,home,visible
+all_event_004876,spain_laliga/2016-2017/2016-09-21 - 21-00 Real Madrid 1 - 1 Villarreal,1,1 - 10:24,624161,Corner,Corner,train,home,visible
+all_event_004877,spain_laliga/2016-2017/2016-09-21 - 21-00 Real Madrid 1 - 1 Villarreal,1,1 - 10:45,645288,Corner,Corner,train,home,visible
+all_event_004884,spain_laliga/2016-2017/2016-09-21 - 21-00 Real Madrid 1 - 1 Villarreal,2,2 - 17:35,1055636,Corner,Corner,train,home,visible
+all_event_004892,spain_laliga/2016-2017/2016-09-21 - 21-00 Real Madrid 1 - 1 Villarreal,2,2 - 33:51,2031242,Corner,Corner,train,away,visible
+all_event_004899,spain_laliga/2016-2017/2016-09-21 - 21-00 Real Madrid 1 - 1 Villarreal,2,2 - 40:30,2430725,Corner,Corner,train,home,visible
+all_event_004903,spain_laliga/2016-2017/2016-09-21 - 21-00 Real Madrid 1 - 1 Villarreal,1,1 - 45:17,2717832,Penalty,Penalty,train,away,visible
+all_event_004919,spain_laliga/2016-2017/2016-10-02 - 21-45 Celta Vigo 4 - 3 Barcelona,2,2 - 18:46,1126905,Penalty,Penalty,train,away,visible
+all_event_004930,spain_laliga/2016-2017/2016-10-02 - 21-45 Celta Vigo 4 - 3 Barcelona,2,2 - 35:54,2154394,Indirect free-kick,Free kick,train,home,visible
+all_event_004941,spain_laliga/2016-2017/2016-10-22 - 17-15 Valencia 2 - 3 Barcelona,1,1 - 06:51,411388,Corner,Corner,train,home,visible
+all_event_004946,spain_laliga/2016-2017/2016-10-22 - 17-15 Valencia 2 - 3 Barcelona,2,2 - 13:36,816952,Indirect free-kick,Free kick,train,home,visible
+all_event_004947,spain_laliga/2016-2017/2016-10-22 - 17-15 Valencia 2 - 3 Barcelona,1,1 - 15:02,902219,Indirect free-kick,Free kick,train,home,visible
+all_event_004971,spain_laliga/2016-2017/2016-10-22 - 17-15 Valencia 2 - 3 Barcelona,2,2 - 48:22,2902307,Penalty,Penalty,train,away,visible
+all_event_004980,spain_laliga/2016-2017/2016-10-29 - 17-15 Alaves 1 - 4 Real Madrid,1,1 - 16:15,975078,Penalty,Penalty,train,away,visible
+all_event_004981,spain_laliga/2016-2017/2016-10-29 - 17-15 Alaves 1 - 4 Real Madrid,2,2 - 19:01,1141505,Indirect free-kick,Free kick,train,away,visible
+all_event_004985,spain_laliga/2016-2017/2016-10-29 - 17-15 Alaves 1 - 4 Real Madrid,2,2 - 21:42,1302520,Indirect free-kick,Free kick,train,home,visible
+all_event_004991,spain_laliga/2016-2017/2016-10-29 - 17-15 Alaves 1 - 4 Real Madrid,2,2 - 29:08,1748151,Indirect free-kick,Free kick,train,away,visible
+all_event_004995,spain_laliga/2016-2017/2016-10-29 - 17-15 Alaves 1 - 4 Real Madrid,2,2 - 33:25,2005600,Penalty,Penalty,train,away,visible
+all_event_005007,spain_laliga/2016-2017/2016-11-19 - 22-45 Atl. Madrid 0 - 3 Real Madrid,1,1 - 03:10,190558,Indirect free-kick,Free kick,train,home,visible
+all_event_005014,spain_laliga/2016-2017/2016-11-19 - 22-45 Atl. Madrid 0 - 3 Real Madrid,2,2 - 10:52,652010,Indirect free-kick,Free kick,train,away,visible
+all_event_005015,spain_laliga/2016-2017/2016-11-19 - 22-45 Atl. Madrid 0 - 3 Real Madrid,2,2 - 11:20,680408,Indirect free-kick,Free kick,train,home,visible
+all_event_005016,spain_laliga/2016-2017/2016-11-19 - 22-45 Atl. Madrid 0 - 3 Real Madrid,1,1 - 11:56,716142,Corner,Corner,train,away,visible
+all_event_005031,spain_laliga/2016-2017/2016-11-19 - 22-45 Atl. Madrid 0 - 3 Real Madrid,2,2 - 25:37,1537234,Penalty,Penalty,train,away,visible
+all_event_005042,spain_laliga/2016-2017/2016-11-19 - 22-45 Atl. Madrid 0 - 3 Real Madrid,2,2 - 34:24,2064947,Corner,Corner,train,home,visible
+all_event_005053,spain_laliga/2016-2017/2016-11-19 - 22-45 Atl. Madrid 0 - 3 Real Madrid,2,2 - 42:26,2546411,Corner,Corner,train,home,visible
+all_event_005057,spain_laliga/2016-2017/2016-11-26 - 18-15 Real Madrid 2 - 1 Gijon,1,1 - 04:09,249553,Penalty,Penalty,train,home,visible
+all_event_005084,spain_laliga/2016-2017/2016-11-26 - 18-15 Real Madrid 2 - 1 Gijon,2,2 - 32:28,1948680,Penalty,Penalty,train,away,visible
+all_event_005088,spain_laliga/2016-2017/2016-11-26 - 18-15 Real Madrid 2 - 1 Gijon,1,1 - 42:12,2532201,Indirect free-kick,Free kick,train,away,visible
+all_event_005092,spain_laliga/2016-2017/2017-01-15 - 22-45 Sevilla 2 - 1 Real Madrid,1,1 - 00:43,43050,Indirect free-kick,Free kick,train,away,visible
+all_event_005108,spain_laliga/2016-2017/2017-01-15 - 22-45 Sevilla 2 - 1 Real Madrid,2,2 - 21:33,1293597,Penalty,Penalty,train,away,visible
+all_event_005146,spain_laliga/2016-2017/2017-02-19 - 22-45 Barcelona 2 - 1 Leganes,1,1 - 29:02,1742365,Direct free-kick,Free kick,val,home,visible
+all_event_005153,spain_laliga/2016-2017/2017-02-19 - 22-45 Barcelona 2 - 1 Leganes,2,2 - 35:59,2159694,Indirect free-kick,Free kick,val,away,visible
+all_event_005154,spain_laliga/2016-2017/2017-02-19 - 22-45 Barcelona 2 - 1 Leganes,2,2 - 37:04,2224201,Corner,Corner,val,home,visible
+all_event_005158,spain_laliga/2016-2017/2017-02-19 - 22-45 Barcelona 2 - 1 Leganes,2,2 - 44:04,2644193,Penalty,Penalty,val,home,visible
+all_event_005182,spain_laliga/2016-2017/2017-02-26 - 22-45 Villarreal 2 - 3 Real Madrid,2,2 - 28:41,1721197,Penalty,Penalty,train,away,visible
+all_event_005208,spain_laliga/2016-2017/2017-03-01 - 23-30 Real Madrid 3 - 3 Las Palmas,2,2 - 10:19,619445,Penalty,Penalty,train,away,visible
+all_event_005214,spain_laliga/2016-2017/2017-03-01 - 23-30 Real Madrid 3 - 3 Las Palmas,1,1 - 15:16,916838,Corner,Corner,train,away,visible
+all_event_005223,spain_laliga/2016-2017/2017-03-01 - 23-30 Real Madrid 3 - 3 Las Palmas,2,2 - 30:29,1829453,Indirect free-kick,Free kick,train,home,visible
+all_event_005226,spain_laliga/2016-2017/2017-03-01 - 23-30 Real Madrid 3 - 3 Las Palmas,2,2 - 32:01,1921144,Corner,Corner,train,home,visible
+all_event_005238,spain_laliga/2016-2017/2017-03-01 - 23-30 Real Madrid 3 - 3 Las Palmas,2,2 - 40:56,2456723,Penalty,Penalty,train,home,visible
+all_event_005241,spain_laliga/2016-2017/2017-03-01 - 23-30 Real Madrid 3 - 3 Las Palmas,2,2 - 43:46,2626605,Corner,Corner,train,home,visible
+all_event_005244,spain_laliga/2016-2017/2017-03-01 - 23-30 Real Madrid 3 - 3 Las Palmas,2,2 - 47:03,2823169,Indirect free-kick,Free kick,train,away,visible
+all_event_005261,spain_laliga/2016-2017/2017-03-19 - 22-45 Barcelona 4 - 2 Valencia,1,1 - 24:05,1445478,Direct free-kick,Free kick,train,home,visible
+all_event_005269,spain_laliga/2016-2017/2017-03-19 - 22-45 Barcelona 4 - 2 Valencia,2,2 - 36:27,2187101,Direct free-kick,Free kick,train,home,visible
+all_event_005271,spain_laliga/2016-2017/2017-03-19 - 22-45 Barcelona 4 - 2 Valencia,1,1 - 39:14,2354205,Direct free-kick,Free kick,train,home,visible
+all_event_005273,spain_laliga/2016-2017/2017-03-19 - 22-45 Barcelona 4 - 2 Valencia,1,1 - 44:29,2669180,Penalty,Penalty,train,home,visible
+all_event_005278,spain_laliga/2016-2017/2017-04-26 - 20-30 Barcelona 7 - 1 Osasuna,2,2 - 11:25,685647,Corner,Corner,train,home,visible
+all_event_005279,spain_laliga/2016-2017/2017-04-26 - 20-30 Barcelona 7 - 1 Osasuna,1,1 - 14:23,863028,Corner,Corner,train,home,visible
+all_event_005282,spain_laliga/2016-2017/2017-04-26 - 20-30 Barcelona 7 - 1 Osasuna,2,2 - 21:40,1300705,Penalty,Penalty,train,home,visible
+all_event_005291,spain_laliga/2016-2017/2017-04-29 - 17-15 Real Madrid 2 - 1 Valencia,2,2 - 11:03,663837,Penalty,Penalty,test,home,visible
+all_event_005292,spain_laliga/2016-2017/2017-04-29 - 17-15 Real Madrid 2 - 1 Valencia,2,2 - 19:46,1186371,Direct free-kick,Free kick,test,home,visible
+all_event_005308,spain_laliga/2016-2017/2017-05-06 - 19-30 Barcelona 4 - 1 Villarreal,2,2 - 36:14,2174730,Penalty,Penalty,val,home,visible
+all_event_005313,spain_laliga/2016-2017/2017-05-21 - 21-00 Barcelona 4 - 2 Eibar,2,2 - 06:59,419536,Corner,Corner,val,home,visible
+all_event_005317,spain_laliga/2016-2017/2017-05-21 - 21-00 Barcelona 4 - 2 Eibar,1,1 - 22:16,1336433,Corner,Corner,val,home,visible
+all_event_005318,spain_laliga/2016-2017/2017-05-21 - 21-00 Barcelona 4 - 2 Eibar,2,2 - 24:36,1476437,Penalty,Penalty,val,home,visible
+all_event_005320,spain_laliga/2016-2017/2017-05-21 - 21-00 Barcelona 4 - 2 Eibar,2,2 - 27:46,1666895,Corner,Corner,val,home,visible
+all_event_005321,spain_laliga/2016-2017/2017-05-21 - 21-00 Barcelona 4 - 2 Eibar,2,2 - 29:46,1786086,Penalty,Penalty,val,home,visible

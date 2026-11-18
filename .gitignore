@@ -1,0 +1,16 @@
+# data (SoccerNet frames are under NDA) and generated outputs
+*.tar.gz
+*.jpg
+*.png
+*.pkl
+*.pt
+results/
+outputs/
+extracted_frames/
+soccer_data/
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# figures with SoccerNet frames stay local; the confusion matrix has no frames
+!visualization/figures/confusion_matrix.png

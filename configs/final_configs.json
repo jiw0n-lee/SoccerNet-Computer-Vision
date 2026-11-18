@@ -1,0 +1,293 @@
+{
+  "_note": "Final configurations selected on train/val only (see README). Test is evaluated once.",
+  "classical_calib_yolo": {
+    "pitch_track": {
+      "geom_tag": "tune2_E_G043_0",
+      "geometry": {
+        "line_mode": "tophat_canny",
+        "tophat_thr": 7,
+        "tophat_k": 11,
+        "hough_thr": 20,
+        "min_len": 12,
+        "max_gap": 6,
+        "top_lines": 10,
+        "vp_margin": 0.1,
+        "min_cross_deg": 12,
+        "extent_tol": 3,
+        "tau": 7.0,
+        "canny_low": 20,
+        "canny_high": 60,
+        "gauss_k": 3,
+        "ellipse": 1
+      },
+      "classify": {
+        "w_fout": 0.5,
+        "w_rec": 1.0,
+        "w_gout": 0.5,
+        "w_pout": 0.0,
+        "max_cost": 1.5,
+        "lam": 0.5,
+        "topk": 5
+      },
+      "image_cues": 0,
+      "reported_test_macro_f1": 0.8030685506343639
+    },
+    "image_track": {
+      "geom_tag": "tune2_E_G047_1",
+      "geometry": {
+        "line_mode": "tophat_canny",
+        "tophat_thr": 7,
+        "tophat_k": 9,
+        "hough_thr": 12,
+        "min_len": 12,
+        "max_gap": 6,
+        "top_lines": 12,
+        "vp_margin": -0.1,
+        "min_cross_deg": 8,
+        "extent_tol": 5,
+        "tau": 4.0,
+        "canny_low": 20,
+        "canny_high": 60,
+        "gauss_k": 3,
+        "ellipse": 1,
+        "ell_min_support": 0.3,
+        "ell_max_tilt": 35.0,
+        "ell_max_resid": 1.0,
+        "ell_line_span": 40
+      },
+      "classify": {
+        "w_fout": 1.0,
+        "w_rec": 2.0,
+        "w_gout": 2.0,
+        "w_pout": 1.0,
+        "max_cost": 1.5,
+        "lam": 1.5,
+        "topk": 10
+      },
+      "image_cues": 1,
+      "reported_test_macro_f1": 0.8940414786159466
+    }
+  },
+  "fully_classical": {
+    "player_detector": {
+      "name": "cp_nosplit",
+      "args": [
+        "--split",
+        "0"
+      ]
+    },
+    "geometries": {
+      "tune2_E_G006_1": {
+        "line_mode": "tophat_canny",
+        "tophat_thr": 13,
+        "tophat_k": 11,
+        "hough_thr": 12,
+        "min_len": 25,
+        "max_gap": 6,
+        "top_lines": 12,
+        "vp_margin": -0.1,
+        "min_cross_deg": 12,
+        "extent_tol": 8,
+        "tau": 7.0,
+        "canny_low": 30,
+        "canny_high": 90,
+        "gauss_k": 1,
+        "ellipse": 1,
+        "ell_min_support": 0.35,
+        "ell_max_tilt": 20.0,
+        "ell_max_resid": 1.2,
+        "ell_line_span": 40
+      },
+      "tune2_E_G006_0": {
+        "line_mode": "tophat_canny",
+        "tophat_thr": 13,
+        "tophat_k": 11,
+        "hough_thr": 12,
+        "min_len": 25,
+        "max_gap": 6,
+        "top_lines": 12,
+        "vp_margin": -0.1,
+        "min_cross_deg": 12,
+        "extent_tol": 8,
+        "tau": 7.0,
+        "canny_low": 30,
+        "canny_high": 90,
+        "gauss_k": 1,
+        "ellipse": 1
+      }
+    },
+    "pitch_track": {
+      "image_cues": 0,
+      "members": [
+        {
+          "geom_tag": "tune2_E_G006_1",
+          "classify": {
+            "w_fout": 2.0,
+            "w_rec": 1.0,
+            "w_gout": 2.0,
+            "w_pout": 0.5,
+            "max_cost": 1.5,
+            "lam": 3.0,
+            "topk": 10
+          },
+          "robust": 0,
+          "C": 10.0,
+          "gamma": "scale",
+          "cv_f1": 0.7818106761599156
+        },
+        {
+          "geom_tag": "tune2_E_G006_0",
+          "classify": {
+            "w_fout": 2.0,
+            "w_rec": 1.0,
+            "w_gout": 2.0,
+            "w_pout": 0.5,
+            "max_cost": 1.5,
+            "lam": 3.0,
+            "topk": 10
+          },
+          "robust": 0,
+          "C": 10.0,
+          "gamma": "scale",
+          "cv_f1": 0.7780792283888752
+        },
+        {
+          "geom_tag": "tune2_E_G006_1",
+          "classify": {
+            "w_fout": 2.0,
+            "w_rec": 0.5,
+            "w_gout": 1.0,
+            "w_pout": 0.5,
+            "max_cost": 1.2,
+            "lam": 3.0,
+            "topk": 5
+          },
+          "robust": 0,
+          "C": 3.0,
+          "gamma": 0.03,
+          "cv_f1": 0.774148984003002
+        },
+        {
+          "geom_tag": "tune2_E_G006_0",
+          "classify": {
+            "w_fout": 2.0,
+            "w_rec": 0.5,
+            "w_gout": 1.0,
+            "w_pout": 0.5,
+            "max_cost": 1.2,
+            "lam": 3.0,
+            "topk": 5
+          },
+          "robust": 0,
+          "C": 10.0,
+          "gamma": "scale",
+          "cv_f1": 0.7740623765042335
+        },
+        {
+          "geom_tag": "tune2_E_G006_0",
+          "classify": {
+            "w_fout": 2.0,
+            "w_rec": 1.0,
+            "w_gout": 2.0,
+            "w_pout": 0.5,
+            "max_cost": 1.5,
+            "lam": 3.0,
+            "topk": 10
+          },
+          "robust": 1,
+          "C": 10.0,
+          "gamma": 0.03,
+          "cv_f1": 0.773650753880514
+        }
+      ],
+      "reported_test_macro_f1": 0.6666666666666666
+    },
+    "image_track": {
+      "image_cues": 1,
+      "members": [
+        {
+          "geom_tag": "tune2_E_G006_0",
+          "classify": {
+            "w_fout": 2.0,
+            "w_rec": 2.0,
+            "w_gout": 2.0,
+            "w_pout": 0.0,
+            "max_cost": 1.2,
+            "lam": 1.5,
+            "topk": 5
+          },
+          "robust": 1,
+          "C": 3.0,
+          "gamma": 0.01,
+          "cv_f1": 0.8310367362890492
+        },
+        {
+          "geom_tag": "tune2_E_G006_0",
+          "classify": {
+            "w_fout": 2.0,
+            "w_rec": 2.0,
+            "w_gout": 2.0,
+            "w_pout": 0.0,
+            "max_cost": 1.2,
+            "lam": 1.5,
+            "topk": 5
+          },
+          "robust": 0,
+          "C": 3.0,
+          "gamma": 0.01,
+          "cv_f1": 0.8274792769955294
+        },
+        {
+          "geom_tag": "tune2_E_G006_1",
+          "classify": {
+            "w_fout": 2.0,
+            "w_rec": 2.0,
+            "w_gout": 2.0,
+            "w_pout": 0.0,
+            "max_cost": 1.2,
+            "lam": 1.5,
+            "topk": 5
+          },
+          "robust": 0,
+          "C": 3.0,
+          "gamma": 0.01,
+          "cv_f1": 0.8271019267919145
+        },
+        {
+          "geom_tag": "tune2_E_G006_0",
+          "classify": {
+            "w_fout": 2.0,
+            "w_rec": 1.0,
+            "w_gout": 2.0,
+            "w_pout": 0.5,
+            "max_cost": 1.5,
+            "lam": 3.0,
+            "topk": 10
+          },
+          "robust": 1,
+          "C": 3.0,
+          "gamma": 0.01,
+          "cv_f1": 0.8247142721287358
+        },
+        {
+          "geom_tag": "tune2_E_G006_1",
+          "classify": {
+            "w_fout": 2.0,
+            "w_rec": 2.0,
+            "w_gout": 2.0,
+            "w_pout": 0.0,
+            "max_cost": 1.2,
+            "lam": 1.5,
+            "topk": 5
+          },
+          "robust": 1,
+          "C": 3.0,
+          "gamma": 0.01,
+          "cv_f1": 0.8234442139517018
+        }
+      ],
+      "reported_test_macro_f1": 0.8146080035942364,
+      "_note": "0.8283 in the first run depended on row order (SVM Platt-scaling CV); 0.8146 is the deterministic value (rows sorted by event_id)."
+    }
+  }
+}
