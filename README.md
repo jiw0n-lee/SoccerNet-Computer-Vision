@@ -1,7 +1,4 @@
-# SoccerNet-Computer-Vision
-[26-2] Computer Vision Team Project
-
-## Pure Classical Homography for Soccer Set-piece Recognition
+# Pure Classical Homography for Soccer Set-piece Recognition
 
 Classify the moment **before a set-piece kick** in broadcast soccer video as **Corner / Free kick / Penalty**,
 using a **classical computer-vision** camera calibration (no learned calibration model).
