@@ -13,9 +13,9 @@ Per frame:
               field-mask consistency, green->world consistency, players-in-pitch
   -> top-K candidates (with all score components) saved for temporal selection.
 
-Usage (inside docker):
-  python /workspace/src/pure_v2/pure_geometry.py --tag v2_default
-  python /workspace/src/pure_v2/pure_geometry.py --tag t15 --tophat-thr 15 --hough-thr 20
+Usage (from the repository root, with PROJECT_ROOT / PURE_RESULTS set):
+  python src/pure_classical/pure_geometry.py --tag v2_default
+  python src/pure_classical/pure_geometry.py --tag t15 --tophat-thr 15 --hough-thr 20
 """
 import argparse
 import json

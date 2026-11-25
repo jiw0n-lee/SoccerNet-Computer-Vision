@@ -1,0 +1,47 @@
+% CVPR template (https://github.com/cvpr-org/author-kit), Korean draft.
+% Compile with XeLaTeX (Overleaf: Menu -> Compiler -> XeLaTeX).
+
+\documentclass[10pt,twocolumn,letterpaper]{article}
+
+%%%%%%%%% PAPER TYPE
+\usepackage{cvpr}              % camera-ready style (authors visible)
+% \usepackage[review]{cvpr}    % anonymous review version with line numbers
+
+\input{preamble}
+
+\definecolor{cvprblue}{rgb}{0.21,0.49,0.74}
+\usepackage[pagebackref,breaklinks,colorlinks,allcolors=cvprblue]{hyperref}
+
+\def\confName{CVPR}
+\def\confYear{2027}
+
+%%%%%%%%% TITLE
+\title{학습 기반 캘리브레이션 없이 축구 세트피스를 인식할 수 있는가?\\
+\large 고전적 호모그래피 추정을 이용한 중계 영상 킥 직전 장면 분류}
+
+%%%%%%%%% AUTHORS
+\author{\TODO{저자 1}\qquad \TODO{저자 2}\qquad \TODO{저자 3}\\
+\TODO{소속}\\
+{\tt\small \TODO{email}}
+}
+
+\begin{document}
+\maketitle
+\input{fig/pipeline}
+\input{sec/0_abstract}
+\input{sec/1_intro}
+\input{sec/2_related}
+\input{sec/3_method}
+\input{sec/4_experiments}
+\input{sec/5_conclusion}
+{
+    \small
+    \bibliographystyle{ieeenat_fullname}
+    \bibliography{main}
+}
+
+% Supplementary material (separate document for a real submission)
+\clearpage
+\input{sec/X_suppl}
+
+\end{document}

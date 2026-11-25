@@ -37,7 +37,10 @@ Under a stricter leakage-safe protocol (game-grouped CV selection, identical for
 ├── ablation/                     # everything else: other methods, feature groups, protocol, improvements, SIFT, tuning
 ├── configs/final_configs.json    # final configurations
 ├── data/                         # data description, fixed event list, cached YOLO CSV (frames not included)
-├── notebooks/setpiece_final.ipynb   # self-contained Colab notebook (Part A data prep + Part B pipeline)
+├── notebooks/
+│   ├── setpiece_final.ipynb            # self-contained Colab notebook (Part A data prep + Part B pipeline)
+│   └── setpiece_final_colab_run.ipynb  # the same notebook executed on free-tier Colab (text outputs = reproduction log)
+├── paper/                        # report (LaTeX, CVPR format)
 ├── tools/make_final_notebook.py  # builds the notebook from the sources
 ├── RESULTS.md
 └── requirements.txt
@@ -63,6 +66,9 @@ Frames are not redistributed (SoccerNet NDA). The package is built once with `sr
 ### Colab
 Upload `notebooks/setpiece_final.ipynb` and the data package, set `DATA_TAR` in the first code cell, *Run all*
 (`BUILD_DATA=True` only to rebuild the package from SoccerNet).
+Part B runs on the free CPU runtime (no GPU needed: YOLO detections are cached in `data/`).
+`notebooks/setpiece_final_colab_run.ipynb` is a full run that reproduces the reported numbers
+(0.894 / 0.815 / 0.667); its image outputs were removed because they contain SoccerNet frames.
 
 ## Evaluation protocol
 - Event-level split fixed in the manifest (train/val/test are game-disjoint SoccerNet splits).

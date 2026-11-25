@@ -1,0 +1,24 @@
+\section{관련 연구}
+\label{sec:related}
+
+\paragraph{축구 영상 이해.}
+SoccerNet~\cite{giancola2018soccernet}과 SoccerNet-v2~\cite{deliege2021soccernetv2}는 수백 경기의 중계 영상에
+골, 코너킥, 프리킥, 페널티킥 등 이벤트의 시각 라벨을 제공하며, 주로 시간 축에서 이벤트를 찾는 action spotting에 쓰였다.
+\citet{cioppa2021camera}는 사전학습된 캘리브레이션과 선수 검출로 얻은 경기장 좌표 표현이 action spotting에 도움이 됨을 보였다.
+본 연구는 이벤트의 \emph{시각}은 주어졌다고 보고, 킥 직전 장면의 \emph{유형}을 경기장 좌표 표현으로 인식한다는 점에서 다르며,
+그 표현을 학습 기반 캘리브레이션 없이 얻는다는 점에 초점을 둔다.
+
+\paragraph{스포츠 경기장 캘리브레이션.}
+초기 연구는 코트 선을 검출하고 경기장 모델과 대응시키는 고전적 방법을 사용하였다~\cite{farin2004robust}.
+\citet{homayounfar2017sports}는 경기장 선 분할과 구조적 모델을 결합하였고,
+\citet{chen2019sports}는 합성 데이터로 학습한 특징 검색 방식을,
+\citet{sha2020endtoend}는 중계 영상용 종단간 캘리브레이션을 제안하였다.
+SoccerNet이 제공하는 CCBV 캘리브레이션은 이러한 학습 기반 계열에 속한다.
+본 연구는 학습 없이 선 검출~\cite{canny1986computational,matas2000robust}과
+사영기하~\cite{hartley2003multiple}만으로 가설을 만들고, 축구 특화 제약과 시간적 일관성으로 이를 보완한다.
+
+\paragraph{고전적 특징과 정합.}
+SIFT~\cite{lowe2004distinctive}와 RANSAC~\cite{fischler1981random}은 영상 정렬의 대표적 고전 도구이다.
+그러나 축구장 선은 코너가 아닌 에지이고, 잔디는 반복 텍스처이며, 경기장 모델 자체에는 기술할 텍스처가 없어
+영상--모델 정합에 키포인트를 직접 쓰기 어렵다. 본 연구는 대신 선과 원이라는 기하 원소를 사용하며,
+키포인트는 같은 이벤트의 프레임 사이 정렬에만 보조적으로 시험한다(부록 \ref{sec:suppl_sift}).
