@@ -2,9 +2,9 @@ numpy>=2.0
 pandas>=2.2
 scikit-learn==1.9.1
 opencv-python-headless==5.0.0.93
+scipy
+joblib
+matplotlib
 tqdm
-matplotlib   # visualization/visualize_best.py
-# optional: only for regenerating YOLO detections (src/data_prep/run_yolo_players.py)
-# huggingface_hub   (src/data_prep/build_dataset.py, SoccerNet download)
-# ultralytics
-# torch
+jupyter
+# only for rebuilding the data package (notebook Part A): huggingface_hub, ultralytics, torch, ffmpeg
