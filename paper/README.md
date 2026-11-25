@@ -25,4 +25,4 @@ Korean is typeset with `kotex` (XeLaTeX). pdfLaTeX will not work.
 - remove `\clearpage\input{sec/X_suppl}` if the supplement must be a separate file
 - before the final version: `\renewcommand{\TODO}[1]{}` in `preamble.tex`
 
-All numbers come from `RESULTS.md`.
+All numbers come from `results/README.md`.

@@ -1,4 +1,4 @@
-"""Builds notebooks/setpiece_final.ipynb = data preparation (data_calib_fix) + pipeline (pure_classical_setpiece_v2).
+"""Builds setpiece_final.ipynb = data preparation (data_calib_fix) + pipeline (pure_classical_setpiece_v2).
 Code cells of the v2 pipeline are taken verbatim from the v2 notebook; data-prep code comes from src/data_prep."""
 import json
 import sys

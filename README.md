@@ -20,30 +20,30 @@ using a **classical computer-vision** camera calibration (no learned calibration
 | CCBV *(baseline)* | pretrained CCBV | YOLO | ≈ 0.77 | – |
 
 Under a stricter leakage-safe protocol (game-grouped CV selection, identical for every method) the two best models score
-**0.845** [0.754, 0.919] (YOLO) and **0.815** [0.721, 0.892] (fully classical) — see RESULTS.md §0.
+**0.845** [0.754, 0.919] (YOLO) and **0.815** [0.721, 0.892] (fully classical) — see [results/](results/README.md) §0.
 
-`calib_*` columns (CCBV predictions) are never read by this code. Details and ablations: [RESULTS.md](RESULTS.md).
+`calib_*` columns (CCBV predictions) are never read by this code. Details and ablations: [results/README.md](results/README.md).
 
-<p align="center"><img src="visualization/figures/confusion_matrix.png" width="360"></p>
+<p align="center"><img src="results/figures/confusion_matrix.png" width="360"></p>
 
 ## Repository layout
 
 ```
-├── src/                          # shared library
-│   ├── data_prep/                #   one-time data preparation: frames (build_dataset.py) + YOLO (run_yolo_players.py)
-│   └── pure_classical/           #   classical homography, features + SVM, classical player detection
-├── best/                         # best model: run_best.py
-├── visualization/                # plot code + figures of the best model
-├── ablation/                     # everything else: other methods, feature groups, protocol, improvements, SIFT, tuning
-├── configs/final_configs.json    # final configurations
-├── data/                         # data description, fixed event list, cached YOLO CSV (frames not included)
-├── notebooks/
-│   ├── setpiece_final.ipynb            # self-contained Colab notebook (Part A data prep + Part B pipeline)
-│   └── setpiece_final_colab_run.ipynb  # the same notebook executed on free-tier Colab (text outputs = reproduction log)
-├── paper/                        # report (LaTeX, CVPR format)
-├── tools/make_final_notebook.py  # builds the notebook from the sources
-├── RESULTS.md
-└── requirements.txt
+├── README.md
+├── requirements.txt
+├── setpiece_final.ipynb            # main Colab notebook (Part A data prep + Part B full pipeline)
+├── setpiece_final_colab_run.ipynb  # the same notebook executed on free-tier Colab (reproduction log)
+├── results/                        # all reported numbers (README.md) + confusion matrix
+├── configs/final_configs.json      # final configurations (selected on train/val)
+├── data/                           # data description, fixed event list, cached YOLO CSV (frames not included)
+├── src/                            # shared library
+│   ├── data_prep/                  #   one-time data preparation: frames + YOLO foot points
+│   └── pure_classical/             #   classical homography, features + SVM, classical player detection
+├── best/                           # best model: run_best.py
+├── visualization/                  # plot code for the best model
+├── ablation/                       # other methods, feature groups, protocol, improvements, SIFT, tuning record
+├── tools/make_final_notebook.py    # builds the notebook from the sources
+└── paper/                          # report (LaTeX, CVPR format)
 ```
 
 ## Quick start
@@ -51,7 +51,7 @@ Under a stricter leakage-safe protocol (game-grouped CV selection, identical for
 ```bash
 pip install -r requirements.txt
 export PROJECT_ROOT=/path/to/soccernet_balanced_4frames   # extracted data package (outputs/ + extracted_frames/)
-export PURE_RESULTS=$PWD/results
+export PURE_RESULTS=$PWD/outputs
 
 python best/run_best.py          # best model -> test metrics
 python visualization/visualize_best.py   # figures -> visualization/figures/
@@ -64,10 +64,10 @@ Frames are not redistributed (SoccerNet NDA). The package is built once with `sr
 (or Part A of the notebook) and then reused. See [data/README.md](data/README.md).
 
 ### Colab
-Upload `notebooks/setpiece_final.ipynb` and the data package, set `DATA_TAR` in the first code cell, *Run all*
+Upload `setpiece_final.ipynb` and the data package, set `DATA_TAR` in the first code cell, *Run all*
 (`BUILD_DATA=True` only to rebuild the package from SoccerNet).
 Part B runs on the free CPU runtime (no GPU needed: YOLO detections are cached in `data/`).
-`notebooks/setpiece_final_colab_run.ipynb` is a full run that reproduces the reported numbers
+`setpiece_final_colab_run.ipynb` is a full run that reproduces the reported numbers
 (0.894 / 0.815 / 0.667); its image outputs were removed because they contain SoccerNet frames.
 
 ## Evaluation protocol

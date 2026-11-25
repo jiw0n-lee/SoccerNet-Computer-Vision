@@ -10,7 +10,7 @@
 
 ```bash
 export PROJECT_ROOT=/path/to/soccernet_balanced_4frames
-export PURE_RESULTS=$PWD/results
+export PURE_RESULTS=$PWD/outputs
 python best/run_best.py         # homography + classification, prints test metrics
 python visualization/visualize_best.py   # -> visualization/figures/
 ```

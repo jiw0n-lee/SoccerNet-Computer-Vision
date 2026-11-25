@@ -4,15 +4,15 @@ Everything that is not the best model. All scripts import the shared library in 
 
 | folder | what | result summary |
 |---|---|---|
-| `reported_methods/run_final.py` | all four reported tracks (Fully Classical / Classical Calib + YOLO × pitch / pitch+image) and the image / pitch / both feature-group ablation | RESULTS.md §1, §3 |
+| `reported_methods/run_final.py` | all four reported tracks (Fully Classical / Classical Calib + YOLO × pitch / pitch+image) and the image / pitch / both feature-group ablation | results/README.md §1, §3 |
 | `protocol/protocol.py` | leakage-safe protocol: game-grouped 5-fold × 2 CV on train+val selects every method the same way, test once, bootstrap 95 % CI, McNemar | notebook Part B4 |
 | `protocol/improve.py` | improvement study: A temporal features, B homography-quality gating, C image/pitch late fusion | notebook Part B5 |
-| `sift/` | appendix: SIFT inter-frame homography propagation | RESULTS.md Appendix A |
-| `tuning/` | record of the hyper-parameter search that produced `configs/final_configs.json` (server scripts) | RESULTS.md §2, §4 |
+| `sift/` | appendix: SIFT inter-frame homography propagation | results/README.md Appendix A |
+| `tuning/` | record of the hyper-parameter search that produced `configs/final_configs.json` (server scripts) | results/README.md §2, §4 |
 
 ```bash
 export PROJECT_ROOT=/path/to/soccernet_balanced_4frames
-export PURE_RESULTS=$PWD/results
+export PURE_RESULTS=$PWD/outputs
 python ablation/reported_methods/run_final.py --step fully      # Fully Classical (no deep learning)
 python ablation/reported_methods/run_final.py --step yolo       # Classical Calib + YOLO
 python ablation/reported_methods/run_final.py --step ablation   # feature groups
