@@ -163,7 +163,6 @@ def refine(H0, ctx, ppts, a, radii=(10, 7, 5, 3)):
 
 def canonical(H):
     """same 180-degree canonicalisation as pure_geometry: the image centre looks at x >= 0."""
-    a = G["a"]
     (cw,), _ = pg.apply_H(np.linalg.inv(H)[None], np.array([[G["Ww"] / 2, G["Hh"] * 0.6]]))
     if cw[0, 0] < 0:
         R = np.diag([-1.0, -1.0, 1.0])

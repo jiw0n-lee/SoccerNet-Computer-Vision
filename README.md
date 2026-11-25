@@ -16,11 +16,21 @@ using a **classical computer-vision** camera calibration (no learned calibration
 |---|---|---|---|---|
 | **Classical Calibration + YOLO** (best) | classical | YOLO | 0.803 | **0.894** |
 | Fully Classical (no deep learning) | classical | classical | 0.667 | 0.815 |
-| Hybrid *(baseline)* | CCBV + Hough refinement | YOLO | 0.745 | – |
-| CCBV *(baseline)* | pretrained CCBV | YOLO | ≈ 0.77 | – |
 
 Under a stricter leakage-safe protocol (game-grouped CV selection, identical for every method) the two best models score
 **0.845** [0.754, 0.919] (YOLO) and **0.815** [0.721, 0.892] (fully classical) — see [results/](results/README.md) §0.
+
+Learned-calibration baselines under the **same** protocol, features and SVM (only the homography changes;
+`ablation/baselines/learned_calib.py`, [results/](results/README.md) §0b):
+
+| Homography (players = YOLO) | pitch-space | pitch-space + image | group-CV (pitch + image) |
+|---|---|---|---|
+| CCBV (pretrained, SoccerNet) | 0.736 | 0.773 [0.669, 0.859] | 0.753 |
+| Hybrid (CCBV init + classical line refinement, RANSAC) | 0.725 | 0.840 [0.749, 0.915] | 0.751 |
+| **Classical (ours)** | **0.790** | **0.845** [0.754, 0.919] | **0.815** |
+
+On the test set the differences to the learned baselines are not significant (McNemar p ≥ 0.38);
+in group-CV and with pitch-space features alone the classical homography is the best of the three.
 
 `calib_*` columns (CCBV predictions) are never read by this code. Details and ablations: [results/README.md](results/README.md).
 
