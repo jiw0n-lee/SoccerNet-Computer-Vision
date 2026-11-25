@@ -33,7 +33,6 @@ On test the differences are not significant (McNemar p ≥ 0.38); in game-groupe
 ## 📁 Project Structure
 ```bash
 ├── setpiece_final.ipynb   # full pipeline: all code, data preparation (Part A), experiments (Part B); with run outputs
-├── demo.ipynb             # shows the reported results and figure from results/ in seconds (no data needed)
 ├── results/
 │   ├── README.md                    # all reported numbers, ablations, protocol notes
 │   ├── protocol_results.json        # raw output of the leakage-safe protocol (notebook B4)
@@ -52,12 +51,9 @@ pip install -r requirements.txt
 Results were verified with Python 3.11, OpenCV 5.0.0, scikit-learn 1.9.1 (the notebook pins these versions).
 
 ## 🚀 How to Run
-**Demo (results only, seconds):**
-```bash
-jupyter notebook demo.ipynb
-```
+The notebook already contains the outputs of a full free-tier Colab run, so the results can be read without running it.
 
-**Full pipeline (Google Colab, free CPU runtime is enough — YOLO detections are cached in the data package):**
+**Run it (Google Colab, free CPU runtime is enough — YOLO detections are cached in the data package):**
 1. Upload `setpiece_final.ipynb` to Colab and the data package `soccernet_balanced_4frames_with_yolo.tar.gz` to Drive.
 2. In the first code cell set `DATA_TAR` to the package path (keep `BUILD_DATA = False`).
 3. *Runtime → Run all.* Part B runs every experiment in order:
