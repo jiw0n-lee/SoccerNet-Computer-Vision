@@ -10,7 +10,7 @@ For every (method, feature set):
   4. Report test macro-F1 with a bootstrap 95% CI, and paired McNemar tests.
 
 Usage:
-  python protocol.py --stage select     # steps 1-3, writes protocol_results.json
+  python ablation/protocol/protocol.py   # steps 1-4, writes $PURE_RESULTS/protocol_results.json
 """
 import argparse
 import itertools

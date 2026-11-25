@@ -12,7 +12,7 @@ Variants (for each method):
           weight w (chosen by CV). Each sub-model may use A and/or B (chosen by CV).
 
 Usage:
-  python improve.py            # writes improve_results.json
+  python ablation/protocol/improve.py   # writes $PURE_RESULTS/improve_results.json
 """
 import argparse
 import json

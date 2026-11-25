@@ -4,7 +4,7 @@ YOLO player detection (DEEP LEARNING) -> player foot points.
 Used ONLY by "Classical Calibration + YOLO" (and the CCBV / Hybrid baselines).
 The "Fully Classical" pipeline does NOT use this file (it uses pure_classical/classical_players.py).
 
-Same settings as the original server run (src/run_pitchspace_player_all.py):
+Same settings as the original detection run:
   model yolo26n.pt, class 0 (person), conf 0.15, imgsz 640, foot point = bottom-centre of the box.
 
 Output schema: event_id, relative_time, bottom_x, bottom_y, det_conf   (+ frame_path, image size)
