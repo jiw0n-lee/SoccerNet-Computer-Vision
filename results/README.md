@@ -8,7 +8,7 @@ CV numbers are the more reliable comparison.
 
 Every method is selected the same way: candidates = geometry (2 tuned + 1 untuned default) × 6 classify settings ×
 robust {0,1} × 20 SVM settings (720 options); selection by **game-grouped** StratifiedGroupKFold(5) × 2 on train+val;
-refit on train+val; test once. 95 % CI = bootstrap over the 75 test events. (`ablation/protocol/protocol.py`)
+refit on train+val; test once. 95 % CI = bootstrap over the 75 test events. (notebook B4, `protocol.py`)
 
 | Method | Features | group-CV Macro-F1 | test Macro-F1 [95 % CI] |
 |---|---|---|---|
@@ -23,14 +23,14 @@ McNemar (same 75 test events, p < 0.05): YOLO-based beats Fully Classical when F
 features alone; Fully Classical pitch+image beats Fully Classical pitch-only (p = 0.003).
 The two best (pitch + image) models are **not** significantly different from each other.
 
-Improvement study (`ablation/protocol/improve.py`, same CV; the variant is chosen by CV): temporal features (A),
+Improvement study (notebook B5, `improve.py`, same CV; the variant is chosen by CV): temporal features (A),
 homography-quality gating (B), A+B and image/pitch late fusion (C) all had **lower** group-CV than the base model
 for both methods, so the base model is kept (test of the variants, for reference: YOLO 0.818–0.866, Fully Classical 0.708–0.802;
 none significantly different from base).
 
 ## 0b. Learned-calibration baselines (same protocol)
 
-`ablation/baselines/learned_calib.py` replaces only the homography and keeps everything else of §0
+Notebook B6 (`learned_calib.py`) replaces only the homography and keeps everything else of §0
 (features, SVM, 720-option game-grouped CV selection, test once). Raw output: `learned_calib_results.json`
 (§0: `protocol_results.json`).
 - **CCBV**: the pretrained SoccerNet calibration (`calib_h*`, present when its confidence ≥ 0.5), used as-is.
@@ -101,6 +101,9 @@ image-only features and the combination is best for both methods.
 
 ## 4. Component analysis (from the search logs, val, averaged over random configurations)
 
+The hyper-parameter search scripts that produced these logs and `final_configs.json` ran on a server and are kept
+in the git history only (commit `aeff99f`, `ablation/tuning/`); the final configurations are embedded in the notebook.
+
 | Line extraction | pitch-space | + image | frames with H |
 |---|---|---|---|
 | Canny | 0.605 | 0.715 | 43.9 % |
@@ -151,7 +154,7 @@ Same protocol for both rows (repeated CV on train+val → test once):
 
 Propagation recovers 5–9 pp more frames with a homography and helps when player positions are accurate
 (YOLO); it does not help the fully classical pipeline, whose bottleneck is player detection.
-Not part of the final models; run after the main test evaluation (code: `ablation/sift/`).
+Not part of the final models; run after the main test evaluation. The SIFT code is not in the final notebook; it is kept in the git history (commit `aeff99f`, `ablation/sift/`).
 
 Why SIFT is not used to match frames to the pitch model directly: pitch markings are edges, not corners
 (no localisation along the line); grass is a repetitive texture (low distinctiveness); the pitch model
