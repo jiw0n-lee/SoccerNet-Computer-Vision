@@ -9,9 +9,9 @@ features + a 'no_geometry' indicator, so the reported metric is over all events.
 
 calib_h*, calib_confidence and CCBV are never read.
 
-Usage (inside docker):
-  python /workspace/src/pure_v2/pure_classify.py --tag v2_default
-  python /workspace/src/pure_v2/pure_classify.py --tag v2_default --final
+Usage (from the repository root, with PROJECT_ROOT / PURE_RESULTS set):
+  python src/pure_classical/pure_classify.py --tag v2_default
+  python src/pure_classical/pure_classify.py --tag v2_default --final
 """
 import argparse
 import json

@@ -7,7 +7,7 @@ Best model: Classical Calibration + YOLO, pitch-space + image features (test Mac
 
 Usage:
   export PROJECT_ROOT=/path/to/soccernet_balanced_4frames   # data package
-  export PURE_RESULTS=$PWD/results
+  export PURE_RESULTS=$PWD/outputs
   python best/run_best.py
   python visualization/visualize_best.py
 Outputs: $PURE_RESULTS/best/  (candidates.pkl, metrics, test_predictions.csv)

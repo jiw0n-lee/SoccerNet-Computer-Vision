@@ -1,0 +1,180 @@
+\section{실험}
+\label{sec:experiments}
+
+\subsection{데이터셋}
+SoccerNet-v2~\cite{deliege2021soccernetv2}의 라벨에서 Corner, Penalty, Direct/Indirect free-kick 이벤트를 가져와
+Direct와 Indirect를 Free kick 하나로 합쳤다. 공이 화면에 보이는(\texttt{visible}) 이벤트만 사용하였고,
+가장 적은 Penalty(173개)에 맞춰 Corner와 Free kick을 공식 split 안에서 무작위로 줄여 클래스 균형을 맞췄다.
+최종 데이터는 6개 리그 148경기의 519개 이벤트(클래스당 173개)이며, split은 train/val/test = 363/81/75(클래스당 121/27/25)이다.
+SoccerNet의 공식 split은 경기 단위로 나뉘어 있어 같은 경기가 서로 다른 split에 나타나지 않는다.
+각 이벤트에서 224p 영상의 킥 직전 4초를 10\,fps로 추출한 뒤 $-2.0,-1.5,-1.0,-0.5$초 프레임($398\times224$)을 사용하였다(총 2{,}076장).
+
+\subsection{평가 프로토콜}
+\label{sec:protocol}
+평가 지표는 test 75개 이벤트 전체에 대한 \mF이다. 호모그래피를 구하지 못한 이벤트도 모두 포함한다.
+설정 선택에는 test를 사용하지 않았으며, 두 가지 선택 절차의 결과를 함께 보고한다.
+\begin{itemize}
+\item \textbf{P1 (튜닝 선택).} 선 검출과 가설 생성 설정 93개(타원 가설 32개 포함)와 점수/시간 설정 25개를 탐색하고,
+val \mF과 train 5-fold CV \mF의 평균으로 선택하였다. 완전 고전적 버전은 train+val의 반복 5-fold CV 상위 5개 설정의 확률 앙상블을 사용하였다.
+\item \textbf{P2 (누수 없는 통일 프로토콜, 주 결과).} 모든 방법에 대해 같은 후보(호모그래피 설정 3개 $\times$ 점수 설정 6개
+$\times$ 특징 구성 2개 $\times$ SVM 20개 = 720개)를 두고, train+val에서 \emph{경기 단위} StratifiedGroupKFold(5)를 2회 반복한
+\mF으로 하나를 고른 뒤, train+val로 재학습하고 test를 한 번 평가한다. 95\% 신뢰구간은 test 이벤트의 bootstrap(2{,}000회),
+방법 간 비교는 같은 test 이벤트에 대한 McNemar 검정~\cite{mcnemar1947note}으로 구한다.
+\end{itemize}
+test가 75개뿐이어서 \mF은 약 $\pm0.05$ 범위에서 우연히 변할 수 있다. 따라서 결론은 P2와 교차검증 수치를 중심으로 내린다.
+
+\paragraph{비교 대상.}
+(i) \textbf{CCBV}: SoccerNet이 제공하는 사전학습 캘리브레이션~\cite{cioppa2021camera}의 호모그래피로 선수를 경기장 좌표로 옮겨 같은 방식으로 분류.
+(ii) \textbf{Hybrid}: CCBV 호모그래피를 초기값으로 모델 선을 투영하고 Canny/Hough로 검출한 선과 맞춘 뒤 RANSAC~\cite{fischler1981random}으로 보정.
+(iii) \textbf{초기 고전적 구현(v0)}: 회색조 Canny와 사각형 템플릿 8개로 호모그래피를 맞추고, 실패한 이벤트는 평가에서 제외.
+세 기준선 모두 같은 YOLO 선수 검출을 사용한다. 단, 기준선 수치는 본 연구의 초기 실험에서 얻은 것으로, P2로 다시 선택되지 않았다.
+
+\subsection{주요 결과}
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+방법 & 캘리브레이션 & 선수 & test \mF \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{학습 기반 캘리브레이션 기준선}} \\
+CCBV~\cite{cioppa2021camera} & 학습 & YOLO & $\approx$0.77 \\
+Hybrid (CCBV+Hough) & 학습+고전 & YOLO & 0.745 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{고전적 캘리브레이션 (본 연구)}} \\
+초기 구현 v0 & 고전 & YOLO & 0.327$^\dagger$ \\
+제안 (P1) & 고전 & YOLO & 0.894 \\
+\textbf{제안 (P2)} & 고전 & YOLO & \textbf{0.845} {\scriptsize [0.754, 0.919]} \\
+완전 고전적 (P1) & 고전 & 고전 & 0.815 \\
+\textbf{완전 고전적 (P2)} & 고전 & 고전 & \textbf{0.815} {\scriptsize [0.721, 0.892]} \\
+\bottomrule
+\end{tabular}
+\caption{세트피스 분류 결과(test 75개 이벤트 전체). 제안 방법은 경기장 좌표 특징과 이미지 특징을 함께 사용한다.
+대괄호는 bootstrap 95\% 신뢰구간. $^\dagger$실패한 이벤트를 제외해 36/75개만 평가된 수치.}
+\label{tab:main}
+\end{table}
+
+\cref{tab:main}이 주요 결과이다. 누수 없는 통일 프로토콜(P2)에서 제안 방법은 test \mF\ 0.845를 기록하였다.
+이는 같은 YOLO 선수 좌표를 쓰면서 캘리브레이션만 학습 기반인 CCBV($\approx$0.77)와 Hybrid(0.745)보다 높다.
+즉 \textbf{RQ1}에 대해, 세트피스 인식이라는 목적에서는 고전적 호모그래피 추정이 학습 기반 캘리브레이션을 대체할 수 있다.
+선수 검출까지 고전적 방법으로 바꾼 완전 고전적 버전도 0.815를 기록하였다. 두 최종 모델의 차이는 McNemar 검정에서 유의하지 않았다.
+P1 선택(0.894)과 P2 선택(0.845)의 차이는 같은 방법에서 선택 절차만 달라 생긴 것으로, 두 신뢰구간은 크게 겹친다.
+초기 구현(v0)은 절반 이상의 이벤트에서 호모그래피를 구하지 못해 평가 자체가 불완전했다.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}llccc@{}}
+\toprule
+방법 & & 이미지만 & 경기장 좌표만 & 둘 다 \\
+\midrule
+\multirow{2}{*}{제안 (YOLO)} & CV & 0.718 & 0.776 & \textbf{0.815} \\
+ & test & 0.839 & 0.790 & \textbf{0.845} \\
+\midrule
+\multirow{2}{*}{완전 고전적} & CV & 0.668 & 0.773 & \textbf{0.831} \\
+ & test & 0.699 & 0.622 & \textbf{0.815} \\
+\bottomrule
+\end{tabular}
+\caption{특징 그룹 제거 실험(P2, \mF). ``이미지만''은 호모그래피를 전혀 쓰지 않는 8개 특징이다.
+CV는 train+val의 경기 단위 교차검증.}
+\label{tab:featgroups}
+\end{table}
+
+\paragraph{호모그래피의 기여.}
+\cref{tab:featgroups}는 호모그래피 없이 계산되는 이미지 특징만 쓴 경우와 비교한다.
+경기 단위 교차검증에서는 두 방법 모두 이미지만 $<$ 경기장 좌표만 $<$ 둘 다의 순서가 일관되게 나타났다.
+즉 고전적 호모그래피로 얻은 경기장 좌표 표현이 화면 단서보다 정보가 많고, 두 표현은 상호 보완적이다.
+제안 방법의 test에서는 이미지만(0.839)과 둘 다(0.845)의 차이가 작았는데, 이는 YOLO의 선수 수와 화면 배치가
+그 자체로 강한 단서이기 때문이며, 75개 test로는 두 구성의 차이를 구분하기 어렵다.
+완전 고전적 버전에서는 경기장 좌표 특징을 더하면 이미지 특징만 쓸 때보다 크게 좋아졌고(0.699$\rightarrow$0.815),
+경기장 좌표만 쓴 경우 대비 개선도 유의하였다(McNemar $p=0.003$).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.72\linewidth]{figures/confusion_matrix.png}
+\caption{제안 방법(P1 선택, test \mF\ 0.894)의 혼동 행렬. 남은 오류는 주로 Free kick을 Corner로 예측한 경우이다.}
+\label{fig:confusion}
+\end{figure}
+
+\paragraph{클래스별 결과.} P1 선택 모델의 클래스별 F1은 Corner 0.873, Free kick 0.851, Penalty 0.958이다(\cref{fig:confusion}).
+Penalty는 키커를 제외한 선수들이 박스 바깥 아크를 따라 늘어서는 배치가 뚜렷해 가장 쉽다.
+가장 흔한 오류는 Free kick을 Corner로 예측한 경우(5건)로, 박스 근처 프리킥은 골문 앞 밀집 배치가 코너킥과 비슷하다.
+
+\subsection{단계별 개선과 구성 요소 분석}
+\label{sec:stepwise}
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}lcc@{}}
+\toprule
+단계 (경기장 좌표 특징만) & test \mF & H 있는 test 이벤트 \\
+\midrule
+v0: 회색조 Canny + 사각형 템플릿 & 0.327 & 36/75$^\dagger$ \\
++ 경계 억제, top-hat, 선 대응, 기하 제약, & \multirow{2}{*}{0.566} & \multirow{2}{*}{56/75} \\
+\quad Viterbi, 실패 이벤트 유지 & & \\
++ 설정 탐색(P1) & 0.750 & 69/75 \\
++ 센터서클 타원 가설 & 0.803 & 65/75 \\
+\bottomrule
+\end{tabular}
+\caption{단계별 개선(제안 방법, 경기장 좌표 특징만, P1). $^\dagger$v0는 나머지 이벤트를 평가하지 못했다.}
+\label{tab:stepwise}
+\end{table}
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+선 추출 & 경기장 좌표 & +이미지 & H 성공 프레임 \\
+\midrule
+Canny & 0.605 & 0.715 & 43.9\% \\
+Top-hat & 0.616 & 0.736 & 42.3\% \\
+\textbf{Top-hat + Canny} & \textbf{0.668} & \textbf{0.763} & \textbf{47.0\%} \\
+\midrule
+시간 가중치 $\lambda$ & 0 & 0.5 & 1.5 \quad / \quad 3.0 \\
+val \mF\ (경기장 좌표) & 0.604 & \textbf{0.654} & 0.626 \quad / \quad 0.625 \\
+\bottomrule
+\end{tabular}
+\caption{구성 요소 분석. 설정 탐색 기록에서 해당 요소를 제외한 설정들을 무작위로 섞은 val \mF\ 평균.}
+\label{tab:components}
+\end{table}
+
+\cref{tab:stepwise}는 초기 구현에서 최종 방법까지의 변화를 보여준다. 가장 큰 개선은 잔디 경계 억제와 선 대응 가설, 기하 제약,
+시간적 선택을 도입한 단계(0.327$\rightarrow$0.566)였다. 초기 구현은 관중석과 잔디의 경계를 경기장 선으로 오인하는 경우가 많았다.
+\cref{tab:components}에서 top-hat 후 Canny를 적용한 선 추출이 가장 좋았고, 적당한 시간 제약($\lambda=0.5$)은
+시간 제약이 없는 경우보다 val \mF을 0.05 높였다(\textbf{RQ3}). 시간 제약이 너무 강하면 오히려 성능이 떨어졌다.
+센터서클 타원 가설은 다른 설정을 고정한 비교에서 val \mF을 0.013, 호모그래피 성공 프레임을 53.5\%에서 55.5\%로 높였다.
+효과는 작지만, 직선만으로는 처리할 수 없는 미드필드 프리킥 장면을 다룰 수 있게 해준다.
+
+\paragraph{선수 검출의 영향.} 같은 고전적 호모그래피에서 경기장 좌표 특징만 쓸 때,
+선수 검출을 YOLO에서 고전적 blob 검출로 바꾸면 test \mF이 0.803에서 0.667로 떨어졌다(P1).
+고전적 검출은 YOLO 대비 재현율 0.52, 정밀도 0.51로, 겹친 선수와 잔디와 색이 비슷한 유니폼에서 약했다.
+즉 완전 고전적 파이프라인의 병목은 캘리브레이션이 아니라 선수 검출이다.
+
+\paragraph{추가 개선 시도.} 4프레임의 시간 변화 특징, 호모그래피 품질에 따른 특징 차단, 이미지/경기장 모델의 후기 융합을 P2와 같은 교차검증으로 시험했으나,
+두 방법 모두에서 교차검증 \mF이 기본 모델보다 낮아 채택하지 않았다.
+
+\subsection{정성적 결과와 실패 분석}
+\begin{figure}[t]
+\centering
+\IfFileExists{figures/best3.png}{%
+  \includegraphics[width=\linewidth]{figures/best3.png}}{%
+  \fbox{\parbox[c][4cm][c]{0.9\linewidth}{\centering \TODO{figures/best3.png: visualization/visualize\_best.py로 생성}}}}
+\caption{클래스별 대표 test 이벤트. 왼쪽: 프레임 위에 추정 호모그래피로 투영한 축구장 모델(하늘색)과 선수 발 위치(노랑).
+오른쪽: $H^{-1}$로 옮긴 선수 위치(색은 킥 전 시간)와 카메라가 비추는 영역.}
+\label{fig:qualitative}
+\end{figure}
+
+\cref{fig:qualitative}는 정답이면서 호모그래피 정합이 가장 좋은 사례이다. 투영한 페널티 박스, 아크, 터치라인이 실제 선과 겹치며,
+경기장 좌표에서 Corner는 골문 앞 밀집, Free kick은 박스 바깥의 흩어진 배치, Penalty는 아크를 따른 일렬 배치가 뚜렷하다.
+다만 많은 프레임에서 정합은 근사적이다. 그럼에도 분류가 견고한 것은 분류기가 정확한 좌표보다 박스, 아크, 코너 구역 같은 거친 배치를 사용하기 때문이다.
+
+\textbf{RQ2}에 답하기 위해 가장 확신하고 틀린 test 이벤트 3개를 살펴보면, 세 건 모두 캘리브레이션 실패가 원인이었다.
+두 건은 4프레임 모두 호모그래피를 구하지 못했는데, 하나는 선수 얼굴을 비춘 근접 촬영이었고,
+다른 하나는 넓은 화면이지만 긴 그림자와 흐린 선 때문에 선 검출이 실패한 경우였다.
+나머지 한 건은 코너 깃발 근처를 비춘 장면에서 직선이 부족해 잘못된 호모그래피(비용 1.43)가 선택되어 선수가 터치라인 밖으로 옮겨졌다.
+4프레임이 모두 근접 촬영인 이벤트는 test에 4개(Corner 2, Free kick 2)였고 Penalty에는 없었다.
+이처럼 근접 촬영 여부가 클래스와 상관되므로, 이런 이벤트를 평가에서 빼면 쉬운 클래스만 남아 수치가 부풀려진다.
+본 연구가 실패 이벤트를 제외하지 않는 이유이다.

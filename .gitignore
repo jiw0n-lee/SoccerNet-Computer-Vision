@@ -4,7 +4,9 @@
 *.png
 *.pkl
 *.pt
-results/
+results/*
+!results/README.md
+!results/figures/
 outputs/
 extracted_frames/
 soccer_data/
@@ -13,4 +15,16 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 # figures with SoccerNet frames stay local; the confusion matrix has no frames
-!visualization/figures/confusion_matrix.png
+!results/figures/confusion_matrix.png
+!paper/figures/confusion_matrix.png
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.xdv
+paper/*.pdf

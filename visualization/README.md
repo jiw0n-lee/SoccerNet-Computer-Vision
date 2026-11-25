@@ -33,4 +33,4 @@ which draws the figures from the notebook's own results.
 
 Note: the homography is only approximately aligned in many frames; classification stays robust because it relies on
 coarse player layout in pitch coordinates (box / arc / corner zones), not on exact positions.
-The per-class figures contain SoccerNet frames and are git-ignored (NDA); only the confusion matrix is committed.
+The per-class figures contain SoccerNet frames and are git-ignored (NDA); only the confusion matrix is committed (copied to `results/figures/`).

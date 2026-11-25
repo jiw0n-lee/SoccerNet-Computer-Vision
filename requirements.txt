@@ -3,6 +3,8 @@ pandas>=2.2
 scikit-learn==1.9.1
 opencv-python-headless==5.0.0.93
 tqdm
-# optional: only for regenerating YOLO detections (src/yolo/run_yolo_players.py)
+matplotlib   # visualization/visualize_best.py
+# optional: only for regenerating YOLO detections (src/data_prep/run_yolo_players.py)
+# huggingface_hub   (src/data_prep/build_dataset.py, SoccerNet download)
 # ultralytics
 # torch

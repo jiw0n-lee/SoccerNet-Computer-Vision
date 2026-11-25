@@ -9,11 +9,11 @@ Players = non-grass blobs inside the (filled) pitch region:
 Large merged blobs (walls, crowded boxes) are split into k players by width.
 
 Output (same schema as the YOLO cache):
-  results/pure_v2/classical_players.csv  [event_id, relative_time, bottom_x, bottom_y, det_conf]
+  $PURE_RESULTS/classical_players.csv  [event_id, relative_time, bottom_x, bottom_y, det_conf]
 
-Usage (inside docker):
-  python /workspace/src/pure_v2/classical_players.py            # all frames
-  python /workspace/src/pure_v2/classical_players.py --viz 16   # debug sheet vs YOLO
+Usage (from the repository root, with PROJECT_ROOT / PURE_RESULTS set):
+  python src/pure_classical/classical_players.py            # all frames
+  python src/pure_classical/classical_players.py --viz 16   # debug sheet vs YOLO
 """
 import argparse
 import os
