@@ -101,6 +101,3 @@ The proposed pipeline reads only the five identity columns; `calib_*` (the pretr
 - Configurations are selected on train + val only (game-grouped `StratifiedGroupKFold(5) × 2`); the test set is evaluated once.
 - 95 % CIs: bootstrap over the 75 test events; method comparisons: McNemar test on the same events.
 - With 75 test events, differences of about ±0.05 are within noise; group-CV is the more reliable comparison.
-
-## 👥 Contributors
-TODO
