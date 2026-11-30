@@ -4,7 +4,7 @@
     "n_repeats": 2,
     "jobs": 100,
     "methods": "Classical Calib + YOLO,Fully Classical",
-    "out": "/data1/hrjung/sn_data/results/pure_v2/protocol_results.json"
+    "out": "results/protocol_results.json"
   },
   "results": [
     {
@@ -71,7 +71,7 @@
         0.8694925678250925
       ],
       "test_events": 75,
-      "test_events_with_H": 57
+      "test_events_with_H": 66
     },
     {
       "method": "Classical Calib + YOLO",
@@ -104,7 +104,7 @@
         0.9190749627610241
       ],
       "test_events": 75,
-      "test_events_with_H": 57
+      "test_events_with_H": 66
     },
     {
       "method": "Fully Classical",
@@ -170,7 +170,7 @@
         0.725823744987943
       ],
       "test_events": 75,
-      "test_events_with_H": 65
+      "test_events_with_H": 66
     },
     {
       "method": "Fully Classical",
@@ -203,7 +203,7 @@
         0.892387293900611
       ],
       "test_events": 75,
-      "test_events_with_H": 65
+      "test_events_with_H": 50
     }
   ],
   "mcnemar": [
