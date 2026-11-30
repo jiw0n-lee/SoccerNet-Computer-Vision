@@ -1,43 +1,77 @@
 # Results
 
 All numbers: Macro-F1 on the **test set (75 events, 25 per class, every event evaluated)** unless marked CV.
-CV = repeated stratified 5-fold × 3 on train+val (444 events). With 75 test events, ±≈0.05 is within noise;
-CV numbers are the more reliable comparison.
+Every number here comes from **protocol P2** (notebook B3, `protocol.py`), applied identically to every method:
 
-## 0. Leakage-safe protocol (recommended numbers for the report)
+- candidates = geometry (2 tuned + 1 untuned default) × 6 classify settings × robust {0,1} × 20 SVM settings (720 options;
+  120 for image-only features, which do not depend on the geometry-selection settings)
+- selection by **game-grouped** StratifiedGroupKFold(5) × 2 Macro-F1 on train+val (444 events)
+- refit on train+val, **test evaluated once**; 95 % CI = bootstrap over the 75 test events; McNemar on the same events
 
-Every method is selected the same way: candidates = geometry (2 tuned + 1 untuned default) × 6 classify settings ×
-robust {0,1} × 20 SVM settings (720 options); selection by **game-grouped** StratifiedGroupKFold(5) × 2 on train+val;
-refit on train+val; test once. 95 % CI = bootstrap over the 75 test events. (notebook B4, `protocol.py`)
+With 75 test events, ±≈0.05 is within noise; group-CV is the more reliable comparison.
+Raw outputs: `protocol_results.json` (B3), `learned_calib_results.json` (B5), `p2_best/` (B7).
 
-| Method | Features | group-CV Macro-F1 | test Macro-F1 [95 % CI] |
+> **Limitation.** The tuned geometry settings and classify settings that P2 chooses from were found during development,
+> when test results were also looked at. P2 selects among them without test, but the candidate set itself is not fully
+> independent of the test set, so the numbers may be somewhat optimistic.
+
+## 1. Main results and feature-group ablation (P2)
+
+For each method and each feature set the configuration is selected separately.
+
+| Method | Features | group-CV Macro-F1 | test Macro-F1 [95 % CI] | test events with ≥ 1 H |
+|---|---|---|---|---|
+| **Classical Calib + YOLO** (best) | pitch + image | 0.815 | **0.845** [0.754, 0.919] | 66 / 75 |
+| Classical Calib + YOLO | pitch | 0.776 | 0.790 [0.689, 0.869] | 66 / 75 |
+| Classical Calib + YOLO | image | 0.718 | 0.839 [0.744, 0.919] | – |
+| **Fully Classical** | pitch + image | 0.831 | **0.815** [0.721, 0.892] | 50 / 75 |
+| Fully Classical | pitch | 0.773 | 0.622 [0.509, 0.726] | 66 / 75 |
+| Fully Classical | image | 0.668 | 0.699 [0.585, 0.801] | – |
+
+- In CV, pitch-space features (from the classical homography) beat image-only features, and the combination is best,
+  for both methods.
+- **Player detection is the bottleneck of the fully classical version**: with pitch-space features only, YOLO players
+  give 0.790 and classical players 0.622 (same homography pipeline).
+- McNemar (p < 0.05): YOLO-based beats Fully Classical when Fully Classical uses pitch or image features alone;
+  Fully Classical pitch + image beats Fully Classical pitch-only (p = 0.003).
+  The two pitch + image models are **not** significantly different from each other.
+- Events without a homography in any frame get imputed pitch features and a `no_geometry` flag, so all 75 events are
+  classified (image features carry them).
+
+## 2. Best model (P2): per-class results
+
+Classical Calib + YOLO, pitch + image. Selected configuration: geometry `tune2_E_G047_1`,
+classify (w_fout, w_rec, w_gout, w_pout) = (2, 1, 2, 0.5), λ = 3.0, top-k 10, robust = 1 (count features dropped),
+RBF-SVM C = 3, γ = 0.01; 49 features, of which 7 image features (`img_player_cnt` is dropped by robust = 1).
+Reproduced by notebook B7 (`visualize_best.py`), which rebuilds the model from `protocol_results.json` and checks that its
+75 test predictions equal those of B3. Files: `p2_best/metrics.json`, `p2_best/test_predictions.csv`,
+`figures/confusion_matrix.png` (B7 also draws representative events / best3, which contain SoccerNet frames and
+are therefore not in the repository).
+
+| | Corner | Free kick | Penalty |
 |---|---|---|---|
-| **Classical Calib + YOLO** | pitch + image | 0.815 | **0.845** [0.754, 0.919] |
-| Classical Calib + YOLO | pitch | 0.776 | 0.790 [0.689, 0.869] |
-| Classical Calib + YOLO | image | 0.718 | 0.839 [0.744, 0.919] |
-| **Fully Classical** | pitch + image | 0.831 | **0.815** [0.721, 0.892] |
-| Fully Classical | pitch | 0.773 | 0.622 [0.509, 0.726] |
-| Fully Classical | image | 0.668 | 0.699 [0.585, 0.801] |
+| F1 | 0.806 | 0.864 | 0.864 |
 
-McNemar (same 75 test events, p < 0.05): YOLO-based beats Fully Classical when Fully Classical uses pitch or image
-features alone; Fully Classical pitch+image beats Fully Classical pitch-only (p = 0.003).
-The two best (pitch + image) models are **not** significantly different from each other.
+Confusion matrix (rows = true, cols = predicted): Corner 25 / 0 / 0, Free kick 6 / 19 / 0, Penalty 6 / 0 / 19.
+**All 12 errors are predicted as Corner.**
 
-Improvement study (notebook B5, `improve.py`, same CV; the variant is chosen by CV): temporal features (A),
-homography-quality gating (B), A+B and image/pitch late fusion (C) all had **lower** group-CV than the base model
-for both methods, so the base model is kept (test of the variants, for reference: YOLO 0.818–0.866, Fully Classical 0.708–0.802;
-none significantly different from base).
+Errors vs homography coverage (frames of the event with a selected H):
 
-## 0b. Learned-calibration baselines (same protocol)
+| frames with H | 0 | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|---|
+| test events | 9 | 16 | 16 | 13 | 21 |
+| errors | 2 | 4 | 1 | 3 | 2 |
 
-Notebook B6 (`learned_calib.py`) replaces only the homography and keeps everything else of §0
-(features, SVM, 720-option game-grouped CV selection, test once). Raw output: `learned_calib_results.json`
-(§0: `protocol_results.json`).
+Errors are not concentrated on events without a homography (2 / 9 without H vs 10 / 66 with H).
+The misclassified events, ordered by confidence, are listed in `p2_best/metrics.json` (`errors`).
+
+## 3. Learned-calibration baselines (same protocol)
+
+Notebook B5 (`learned_calib.py`) replaces only the homography and keeps everything else of §1
+(features, SVM, game-grouped CV selection, test once).
 - **CCBV**: the pretrained SoccerNet calibration (`calib_h*`, present when its confidence ≥ 0.5), used as-is.
 - **Hybrid**: CCBV as initialisation, then classical refinement (project the pitch model, match to the nearest
   top-hat + Canny line pixel, RANSAC; kept only if the classical cost of `pure_geometry.py` drops).
-
-Both cover the same frames (94.7 % of test frames, 73/75 test events have ≥ 1 H; classical: 57/75 events).
 
 | Homography | Players | group-CV (pitch) | test (pitch) | group-CV (pitch + image) | test (pitch + image) [95 % CI] |
 |---|---|---|---|---|---|
@@ -48,114 +82,24 @@ Both cover the same frames (94.7 % of test frames, 73/75 test events have ≥ 1 
 | Hybrid | classical | 0.736 | 0.657 | 0.756 | 0.736 [0.626, 0.827] |
 | **Classical (ours, Fully Classical)** | classical | **0.773** | 0.622 | **0.831** | **0.815** [0.721, 0.892] |
 
-McNemar on the same 75 test events: ours (YOLO, pitch + image) vs CCBV 13:8 correct-only, p = 0.38;
-vs Hybrid 8:8, p = 1.0. No learned baseline differs significantly from ours on test.
+Test events with ≥ 1 H: CCBV / Hybrid 73 / 75, classical (ours, YOLO pitch + image) 66 / 75.
+
+McNemar on the same 75 test events: ours (YOLO, pitch + image) vs CCBV 13 : 8 correct-only, p = 0.38;
+vs Hybrid 8 : 8, p = 1.0. No learned baseline differs significantly from ours on test.
 In group-CV the classical homography is the best calibration in every row, and with pitch-space features
 alone (where the homography matters most) it is also the best on test.
+→ The classical homography is **on par with or better than** a learned calibration, not clearly better.
 
-The headline numbers in §1 (0.894 / 0.803 / 0.815 / 0.667) come from the original selection
-(val Macro-F1 + train CV, or repeated CV for Fully Classical). The same best method scores 0.845 under the stricter
-protocol above; the difference is selection noise on a 75-event test set (CIs overlap).
+## 4. Improvement attempts that were not adopted
 
-## 1. Main comparison
+Notebook B4 (`improve.py`, same CV splits; the variant is chosen by CV): temporal features (A),
+homography-quality gating (B), A+B and image/pitch late fusion (C) all had **lower** group-CV than the base model
+for both methods, so the base model is kept (test of the variants, for reference only: YOLO 0.818–0.866,
+Fully Classical 0.708–0.802; none significantly different from base).
 
-| Method | Homography | Players | pitch-space | pitch-space + image |
-|---|---|---|---|---|
-| Pure Classical v0 (starting point) | classical (old) | YOLO | 0.327 (only 36/75 events evaluable) | – |
-| **Fully Classical** | classical | classical | 0.667 | **0.815** |
-| **Classical Calibration + YOLO** | classical | YOLO | **0.803** | **0.894** |
-| Hybrid *(early run, superseded by §0b)* | CCBV + Hough refinement | YOLO | 0.745 | – |
-| CCBV *(early run, superseded by §0b)* | CCBV | YOLO | ≈ 0.77 | – |
+## Development history
 
-Per-class F1 (Classical Calibration + YOLO, pitch-space): Corner 0.746, Free kick 0.727, Penalty 0.936.
-Remaining errors are mostly Free kick → Corner.
-
-- A classical homography is competitive with a learned calibration prior; the baseline rows here are early runs
-  (fixed SVM, simpler features). The like-for-like comparison is §0b.
-- Without any deep learning the pipeline reaches 0.815 (with image features).
-
-## 2. Step-wise improvement (Classical Calibration + YOLO, pitch-space features)
-
-| Step | test Macro-F1 | test events with ≥1 H |
-|---|---|---|
-| v0: Canny on gray + quadrilateral templates, failed events dropped | 0.327 | 36 / 75 (others not evaluated) |
-| v2: field-boundary suppression, top-hat lines, line↔model correspondences, geometric constraints, Viterbi, keep all events | 0.566 | 56 / 75 |
-| + hyper-parameter search (val) | 0.750 | 69 / 75 |
-| + centre-circle ellipse hypotheses | 0.803 | 65 / 75 |
-
-## 3. Feature-group ablation (does the homography help?)
-
-Same final configurations, only the feature set changes; identical protocol for every cell.
-
-| Method | | image only | pitch-space only | both |
-|---|---|---|---|---|
-| Classical Calib + YOLO | CV | 0.70–0.71 | 0.76 | 0.79–0.80 |
-| | test | 0.82–0.84 | 0.73–0.79 | 0.84–0.85 |
-| Fully Classical | CV | 0.67 | 0.73–0.77 | 0.82–0.83 |
-| | test | 0.71 | 0.68–0.73 | 0.76–0.82 |
-
-Ranges = the two final configurations. In CV, pitch-space features (from the classical homography) beat
-image-only features and the combination is best for both methods.
-
-*image features* (8, no homography): player count / mean / spread in the image, grass ratio, white-line pixels, number of lines.
-
-## 4. Component analysis (from the search logs, val, averaged over random configurations)
-
-The hyper-parameter search scripts that produced these logs and `final_configs.json` ran on a server and are kept
-in the git history only (commit `aeff99f`, `ablation/tuning/`); the final configurations are embedded in the notebook.
-
-| Line extraction | pitch-space | + image | frames with H |
-|---|---|---|---|
-| Canny | 0.605 | 0.715 | 43.9 % |
-| Top-hat | 0.616 | 0.736 | 42.3 % |
-| **Top-hat + Canny** | **0.668** | **0.763** | **47.0 %** |
-
-| Temporal weight λ | 0 (off) | 0.5 | 1.5 | 3.0 |
-|---|---|---|---|---|
-| val Macro-F1 (pitch-space) | 0.604 | **0.654** | 0.626 | 0.625 |
-
-Ellipse on vs off with everything else fixed: +0.013 val Macro-F1, frames with H 53.5 → 55.5 %.
-
-## 5. Player detection is the bottleneck
-
-| Players (same classical homography) | pitch-space test Macro-F1 |
-|---|---|
-| Classical grass-blob detector | 0.667 |
-| YOLO | 0.803 |
-
-Classical detector vs YOLO (train frames, diagnostic): recall 0.52, precision 0.51.
-Stronger classical detectors (adaptive grass model, projection splitting) matched YOLO better
-(recall up to 0.65) but were not selected by CV.
-
-## 6. Protocol notes
-
-- Fully Classical: the final model is a top-5 probability ensemble chosen by repeated CV on train+val.
-  This selection rule was adopted after a first fully classical test evaluation (0.677 / 0.763); both are reported.
-- An earlier value of 0.828 for Fully Classical (+image) depended on feature-row order inside the SVM's
-  probability calibration; with deterministic ordering the value is **0.815**.
-
-## Appendix A. SIFT inter-frame homography propagation
-
-Lecture-style keypoint pipeline applied **between the 4 frames of an event** (the camera mostly pans/zooms,
-so two frames are related by a homography):
-SIFT (DoG) keypoints on the pitch → 128-d descriptors → L2 + Lowe ratio test → RANSAC homography G_ij →
-transfer pitch homographies H_j = G_ij H_i → re-score on frame j → temporal Viterbi.
-
-SIFT matching: median 420 keypoints / frame, adjacent pairs matched 79 %, median 104 inliers.
-
-Same protocol for both rows (repeated CV on train+val → test once):
-
-| Method | Features | frames with H | CV Macro-F1 | test Macro-F1 |
-|---|---|---|---|---|
-| Classical Calib + YOLO | pitch-space | 62 % → 71 % | 0.764 → 0.783 | 0.786 → 0.800 |
-| Classical Calib + YOLO | + image | 80 % → 85 % | 0.800 → 0.813 | 0.841 → 0.867 |
-| Fully Classical | pitch-space | 73 % → 81 % | 0.770 → 0.767 | 0.680 → 0.681 |
-| Fully Classical | + image | 73 % → 81 % | 0.828 → 0.831 | 0.816 → 0.774 |
-
-Propagation recovers 5–9 pp more frames with a homography and helps when player positions are accurate
-(YOLO); it does not help the fully classical pipeline, whose bottleneck is player detection.
-Not part of the final models; run after the main test evaluation. The SIFT code is not in the final notebook; it is kept in the git history (commit `aeff99f`, `ablation/sift/`).
-
-Why SIFT is not used to match frames to the pitch model directly: pitch markings are edges, not corners
-(no localisation along the line); grass is a repetitive texture (low distinctiveness); the pitch model
-has no texture to describe; and broadcast viewpoints differ strongly between games.
+An earlier selection procedure (P1: SVM chosen on val, configurations chosen while test results were also inspected)
+gave higher test numbers (e.g. 0.894). It is not used for any reported number; its code, the step-wise development
+table, the component analysis of the tuning logs and the SIFT inter-frame experiment are kept in the git history only
+(commit `aeff99f`).

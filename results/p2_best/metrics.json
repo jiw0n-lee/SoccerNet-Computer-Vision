@@ -1,0 +1,194 @@
+{
+  "method": "Classical Calib + YOLO",
+  "features": "both",
+  "selected": {
+    "geometry": "final_yolo_tune2_E_G047_1",
+    "classify": {
+      "w_fout": 2.0,
+      "w_rec": 1.0,
+      "w_gout": 2.0,
+      "w_pout": 0.5,
+      "max_cost": 1.5,
+      "lam": 3.0,
+      "topk": 10
+    },
+    "robust": 1,
+    "C": 3,
+    "gamma": 0.01
+  },
+  "n_features": 49,
+  "features_used": [
+    "valid_ratio",
+    "no_geometry",
+    "img_px_mean",
+    "img_py_mean",
+    "img_px_std",
+    "img_py_std",
+    "img_field_frac",
+    "img_line_px",
+    "img_n_lines",
+    "view_x",
+    "view_y",
+    "view_bx",
+    "view_by",
+    "view_tx",
+    "view_ty",
+    "h_cost",
+    "h_rec",
+    "view_d_goal",
+    "view_d_spot",
+    "view_d_corner",
+    "pl_x_mean",
+    "pl_x_std",
+    "pl_y_mean",
+    "pl_y_std",
+    "pl_x_q25",
+    "pl_x_q75",
+    "pl_dgoal_mean",
+    "pl_dgoal_min",
+    "pl_dgoal_q25",
+    "pl_in_box",
+    "pl_in_garea",
+    "pl_arc_zone",
+    "pl_corner_zone",
+    "pl_mid",
+    "grid_0",
+    "grid_1",
+    "grid_2",
+    "grid_3",
+    "grid_4",
+    "grid_5",
+    "grid_6",
+    "grid_7",
+    "grid_8",
+    "grid_9",
+    "grid_10",
+    "grid_11",
+    "grid_12",
+    "grid_13",
+    "grid_14"
+  ],
+  "group_cv_f1": 0.8149760180859447,
+  "test": {
+    "accuracy": 0.84,
+    "balanced_accuracy": 0.84,
+    "macro_f1": 0.844574780058651,
+    "macro_auc": 0.9168
+  },
+  "per_class_f1": {
+    "Corner": 0.8064516129032258,
+    "Free kick": 0.8636363636363636,
+    "Penalty": 0.8636363636363636
+  },
+  "confusion_matrix": {
+    "labels": [
+      "Corner",
+      "Free kick",
+      "Penalty"
+    ],
+    "rows_true_cols_pred": [
+      [
+        25,
+        0,
+        0
+      ],
+      [
+        6,
+        19,
+        0
+      ],
+      [
+        6,
+        0,
+        19
+      ]
+    ]
+  },
+  "test_events_with_H": 66,
+  "errors": [
+    {
+      "event_id": "all_event_000487",
+      "cls": "Penalty",
+      "prediction": "Corner",
+      "confidence": 0.917990876170394,
+      "n_frames_h": 3
+    },
+    {
+      "event_id": "all_event_003105",
+      "cls": "Penalty",
+      "prediction": "Corner",
+      "confidence": 0.9024207586967543,
+      "n_frames_h": 1
+    },
+    {
+      "event_id": "all_event_002179",
+      "cls": "Penalty",
+      "prediction": "Corner",
+      "confidence": 0.8528603490212527,
+      "n_frames_h": 3
+    },
+    {
+      "event_id": "all_event_003723",
+      "cls": "Free kick",
+      "prediction": "Corner",
+      "confidence": 0.843415374949641,
+      "n_frames_h": 1
+    },
+    {
+      "event_id": "all_event_000922",
+      "cls": "Penalty",
+      "prediction": "Corner",
+      "confidence": 0.7550590812527969,
+      "n_frames_h": 3
+    },
+    {
+      "event_id": "all_event_000571",
+      "cls": "Free kick",
+      "prediction": "Corner",
+      "confidence": 0.6897346769900738,
+      "n_frames_h": 4
+    },
+    {
+      "event_id": "all_event_004824",
+      "cls": "Free kick",
+      "prediction": "Corner",
+      "confidence": 0.6782433134088228,
+      "n_frames_h": 0
+    },
+    {
+      "event_id": "all_event_002727",
+      "cls": "Penalty",
+      "prediction": "Corner",
+      "confidence": 0.6714777907134342,
+      "n_frames_h": 2
+    },
+    {
+      "event_id": "all_event_003103",
+      "cls": "Free kick",
+      "prediction": "Corner",
+      "confidence": 0.6286366614111213,
+      "n_frames_h": 1
+    },
+    {
+      "event_id": "all_event_005292",
+      "cls": "Free kick",
+      "prediction": "Corner",
+      "confidence": 0.5641385570873904,
+      "n_frames_h": 4
+    },
+    {
+      "event_id": "all_event_002720",
+      "cls": "Penalty",
+      "prediction": "Corner",
+      "confidence": 0.5333036941069752,
+      "n_frames_h": 1
+    },
+    {
+      "event_id": "all_event_002247",
+      "cls": "Free kick",
+      "prediction": "Corner",
+      "confidence": 0.4630539145818976,
+      "n_frames_h": 0
+    }
+  ]
+}
