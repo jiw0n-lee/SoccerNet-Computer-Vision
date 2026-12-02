@@ -1,5 +1,5 @@
 # ⚽ Soccer Set-piece Recognition with Classical Homography
-### Corner / Free kick / Penalty from the 4 broadcast frames before the kick — no learned camera calibration
+### Corner / Free kick / Penalty from the 4 broadcast frames before the annotated event — no learned camera calibration
 
 ---
 
@@ -26,7 +26,7 @@ homography with **classical computer vision** only:
 
 All rows use the same features, SVM and model selection; only the homography (and player detector) changes.
 On test the differences are not significant (McNemar p ≥ 0.38); in game-grouped CV the classical homography is the best
-(0.815 vs 0.753 / 0.751), so the classical homography is on par with or better than a learned calibration.
+(0.815 vs 0.753 / 0.751).
 P2 = configuration selected by game-grouped CV on train+val, test evaluated once. The candidate settings were found
 during development, when test results were also looked at, so the numbers may be somewhat optimistic.
 Full tables, ablations and per-class results: [results/README.md](results/README.md).
@@ -35,10 +35,11 @@ Full tables, ablations and per-class results: [results/README.md](results/README
 
 ## 📁 Project Structure
 ```bash
-├── setpiece_final.ipynb   # full pipeline: all code, data preparation (Part A), experiments (Part B); with run outputs
+├── setpiece_final.ipynb   # full pipeline: all code, data preparation (Part A), experiments (Part B), with the outputs of the Colab run
 ├── results/
 │   ├── README.md                    # all reported numbers (P2), ablations, per-class results
 │   ├── protocol_results.json        # raw output of protocol P2 (notebook B3)
+│   ├── improve_results.json         # raw output of the improvement study (notebook B4)
 │   ├── learned_calib_results.json   # raw output of the learned-calibration baselines (notebook B5)
 │   ├── p2_best/                     # best model (P2): metrics.json (per-class F1, confusion matrix, errors), test predictions
 │   └── figures/confusion_matrix.png # best model (P2); figures with SoccerNet frames (best3 etc.) stay local
@@ -52,13 +53,11 @@ git clone https://github.com/jiw0n-lee/SoccerNet-Computer-Vision.git
 cd SoccerNet-Computer-Vision
 pip install -r requirements.txt
 ```
-Results were verified with Python 3.11, OpenCV 5.0.0, scikit-learn 1.9.1 (the notebook pins these versions).
+Tested with Python 3.11 (Colab) and 3.12, OpenCV 5.0.0 and scikit-learn 1.9.1 (the notebook pins these versions).
 
 ## 🚀 How to Run
-The notebook keeps the Colab outputs of the cells whose code did not change (B3 protocol, B4 improvement study);
-the cells changed when the repository was unified on P2 have no stored output. The whole of Part B was re-run
-from scratch with the current code (B1–B7, Python 3.12, OpenCV 5.0.0, scikit-learn 1.9.1) and reproduced every
-number in `results/` exactly.
+Some cells have no stored output. All of Part B was re-run with the current code (Python 3.12, OpenCV 5.0.0,
+scikit-learn 1.9.1) and gives the numbers in `results/`.
 
 **Run it (Google Colab, free CPU runtime is enough — YOLO detections are cached in the data package):**
 1. Upload `setpiece_final.ipynb` to Colab and the data package `soccernet_balanced_4frames_with_yolo.tar.gz` to Drive.
@@ -87,7 +86,8 @@ repository**. Request access at https://www.soccer-net.org; the data package is 
 **Preparation (Part A).** Visible events only; all 173 penalties; Corner and Free kick randomly down-sampled inside each
 official split to the same count (the fixed list of 519 events is embedded in the notebook as `balanced_events.csv`).
 For each event the 224p video is cut with `ffmpeg -ss t−4 -t 4 -vf fps=10` and the frames at −2.0 / −1.5 / −1.0 / −0.5 s
-are kept (398 × 224 px, 2,076 frames). YOLO person detections (`yolo26n.pt`, conf ≥ 0.15) are extracted once and cached.
+are kept (398 × 224 px, 2,076 frames). YOLO person detections (`yolo26n.pt`, conf ≥ 0.15) are extracted once and cached;
+the pipeline uses detections with conf ≥ 0.3.
 
 **Split** (official SoccerNet split, game-disjoint; never re-shuffled):
 
