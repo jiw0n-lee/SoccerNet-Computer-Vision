@@ -1,0 +1,414 @@
+{
+  "results": [
+    {
+      "method": "Classical Calib + YOLO",
+      "variant": "base",
+      "final_choice": true,
+      "cv_f1": 0.8149760180859447,
+      "test": {
+        "accuracy": 0.84,
+        "balanced_accuracy": 0.84,
+        "macro_f1": 0.844574780058651,
+        "macro_auc": 0.9168
+      },
+      "test_f1_ci95": [
+        0.7542944413947321,
+        0.9190749627610241
+      ],
+      "selected": {
+        "temporal": 0,
+        "geometry": "final_yolo_tune2_E_G047_1",
+        "classify": {
+          "w_fout": 2.0,
+          "w_rec": 1.0,
+          "w_gout": 2.0,
+          "w_pout": 0.5,
+          "max_cost": 1.5,
+          "lam": 3.0,
+          "topk": 10
+        },
+        "gate": "none",
+        "robust": 1,
+        "C": 3,
+        "gamma": 0.01
+      }
+    },
+    {
+      "method": "Classical Calib + YOLO",
+      "variant": "A",
+      "final_choice": false,
+      "cv_f1": 0.800475443808868,
+      "test": {
+        "accuracy": 0.84,
+        "balanced_accuracy": 0.84,
+        "macro_f1": 0.843741765480896,
+        "macro_auc": 0.9533333333333333
+      },
+      "test_f1_ci95": [
+        0.7531712467305446,
+        0.9127510176448135
+      ],
+      "selected": {
+        "temporal": 1,
+        "geometry": "final_yolo_tune2_E_G043_0",
+        "classify": {
+          "w_fout": 1.0,
+          "w_rec": 2.0,
+          "w_gout": 2.0,
+          "w_pout": 1.0,
+          "max_cost": 1.5,
+          "lam": 1.5,
+          "topk": 10
+        },
+        "gate": "none",
+        "robust": 1,
+        "C": 3,
+        "gamma": 0.01
+      },
+      "vs_base_mcnemar": {
+        "variant_only_correct": 5,
+        "base_only_correct": 5,
+        "p_value": 1.0
+      }
+    },
+    {
+      "method": "Classical Calib + YOLO",
+      "variant": "B",
+      "final_choice": false,
+      "cv_f1": 0.8063773930925257,
+      "test": {
+        "accuracy": 0.8133333333333334,
+        "balanced_accuracy": 0.8133333333333335,
+        "macro_f1": 0.8181367243867244,
+        "macro_auc": 0.9437333333333333
+      },
+      "test_f1_ci95": [
+        0.7193944111273481,
+        0.8954195656089486
+      ],
+      "selected": {
+        "temporal": 0,
+        "geometry": "final_yolo_tune2_E_G047_1",
+        "classify": {
+          "w_fout": 2.0,
+          "w_rec": 1.0,
+          "w_gout": 2.0,
+          "w_pout": 0.5,
+          "max_cost": 1.5,
+          "lam": 3.0,
+          "topk": 10
+        },
+        "gate": "hcost>q75",
+        "robust": 0,
+        "C": 3,
+        "gamma": 0.01
+      },
+      "vs_base_mcnemar": {
+        "variant_only_correct": 0,
+        "base_only_correct": 2,
+        "p_value": 0.5
+      }
+    },
+    {
+      "method": "Classical Calib + YOLO",
+      "variant": "A+B",
+      "final_choice": false,
+      "cv_f1": 0.7976384643173265,
+      "test": {
+        "accuracy": 0.84,
+        "balanced_accuracy": 0.84,
+        "macro_f1": 0.8428450558148421,
+        "macro_auc": 0.9725333333333334
+      },
+      "test_f1_ci95": [
+        0.7548377112083391,
+        0.9169259559884559
+      ],
+      "selected": {
+        "temporal": 1,
+        "geometry": "final_yolo_tune2_E_G043_0",
+        "classify": {
+          "w_fout": 2.0,
+          "w_rec": 1.0,
+          "w_gout": 2.0,
+          "w_pout": 0.5,
+          "max_cost": 1.5,
+          "lam": 3.0,
+          "topk": 10
+        },
+        "gate": "hcost>q75",
+        "robust": 0,
+        "C": 3,
+        "gamma": 0.01
+      },
+      "vs_base_mcnemar": {
+        "variant_only_correct": 3,
+        "base_only_correct": 3,
+        "p_value": 1.0
+      }
+    },
+    {
+      "method": "Classical Calib + YOLO",
+      "variant": "C",
+      "final_choice": false,
+      "cv_f1": 0.7816771442853931,
+      "test": {
+        "accuracy": 0.8666666666666667,
+        "balanced_accuracy": 0.8666666666666667,
+        "macro_f1": 0.8664381884944921,
+        "macro_auc": 0.9634666666666667
+      },
+      "test_f1_ci95": [
+        0.7806053783477317,
+        0.9355620648365431
+      ],
+      "selected": {
+        "w_image": 0.5,
+        "image_sub": {
+          "temporal": 0,
+          "geometry": "final_yolo_tune2_E_G043_0",
+          "classify": {
+            "w_fout": 1.0,
+            "w_rec": 1.0,
+            "w_gout": 1.0,
+            "w_pout": 0.5,
+            "max_cost": 1.2,
+            "lam": 0.5,
+            "topk": 8
+          },
+          "gate": "none",
+          "robust": 0,
+          "C": 3,
+          "gamma": "scale"
+        },
+        "pitch_sub": {
+          "temporal": 0,
+          "geometry": "final_yolo_tune2_E_G047_1",
+          "classify": {
+            "w_fout": 2.0,
+            "w_rec": 1.0,
+            "w_gout": 2.0,
+            "w_pout": 0.5,
+            "max_cost": 1.5,
+            "lam": 3.0,
+            "topk": 10
+          },
+          "gate": "none",
+          "robust": 0,
+          "C": 1,
+          "gamma": 0.03
+        }
+      },
+      "vs_base_mcnemar": {
+        "variant_only_correct": 4,
+        "base_only_correct": 2,
+        "p_value": 0.6875
+      }
+    },
+    {
+      "method": "Fully Classical",
+      "variant": "base",
+      "final_choice": true,
+      "cv_f1": 0.8311005351777883,
+      "test": {
+        "accuracy": 0.8133333333333334,
+        "balanced_accuracy": 0.8133333333333335,
+        "macro_f1": 0.8146080035942364,
+        "macro_auc": 0.9466666666666667
+      },
+      "test_f1_ci95": [
+        0.720906608457456,
+        0.892387293900611
+      ],
+      "selected": {
+        "temporal": 0,
+        "geometry": "final_fc_tune2_E_G006_1",
+        "classify": {
+          "w_fout": 2.0,
+          "w_rec": 2.0,
+          "w_gout": 2.0,
+          "w_pout": 0.0,
+          "max_cost": 1.2,
+          "lam": 1.5,
+          "topk": 5
+        },
+        "gate": "none",
+        "robust": 1,
+        "C": 3,
+        "gamma": "scale"
+      }
+    },
+    {
+      "method": "Fully Classical",
+      "variant": "A",
+      "final_choice": false,
+      "cv_f1": 0.8209975217687345,
+      "test": {
+        "accuracy": 0.7866666666666666,
+        "balanced_accuracy": 0.7866666666666667,
+        "macro_f1": 0.786583522297808,
+        "macro_auc": 0.9392
+      },
+      "test_f1_ci95": [
+        0.6895182210792908,
+        0.8763521235660084
+      ],
+      "selected": {
+        "temporal": 1,
+        "geometry": "final_fc_tune2_E_G006_0",
+        "classify": {
+          "w_fout": 2.0,
+          "w_rec": 2.0,
+          "w_gout": 2.0,
+          "w_pout": 0.0,
+          "max_cost": 1.2,
+          "lam": 1.5,
+          "topk": 5
+        },
+        "gate": "none",
+        "robust": 1,
+        "C": 10,
+        "gamma": 0.01
+      },
+      "vs_base_mcnemar": {
+        "variant_only_correct": 3,
+        "base_only_correct": 5,
+        "p_value": 0.7265625
+      }
+    },
+    {
+      "method": "Fully Classical",
+      "variant": "B",
+      "final_choice": false,
+      "cv_f1": 0.8287643763756856,
+      "test": {
+        "accuracy": 0.8,
+        "balanced_accuracy": 0.8000000000000002,
+        "macro_f1": 0.8017543859649123,
+        "macro_auc": 0.9341333333333334
+      },
+      "test_f1_ci95": [
+        0.698064954564696,
+        0.8876582817684512
+      ],
+      "selected": {
+        "temporal": 0,
+        "geometry": "final_fc_tune2_E_G006_0",
+        "classify": {
+          "w_fout": 1.0,
+          "w_rec": 1.0,
+          "w_gout": 1.0,
+          "w_pout": 0.5,
+          "max_cost": 1.2,
+          "lam": 0.5,
+          "topk": 8
+        },
+        "gate": "hcost>q75",
+        "robust": 1,
+        "C": 10,
+        "gamma": 0.01
+      },
+      "vs_base_mcnemar": {
+        "variant_only_correct": 4,
+        "base_only_correct": 5,
+        "p_value": 1.0
+      }
+    },
+    {
+      "method": "Fully Classical",
+      "variant": "A+B",
+      "final_choice": false,
+      "cv_f1": 0.8137605425941574,
+      "test": {
+        "accuracy": 0.7866666666666666,
+        "balanced_accuracy": 0.7866666666666667,
+        "macro_f1": 0.7890437759843483,
+        "macro_auc": 0.9130666666666666
+      },
+      "test_f1_ci95": [
+        0.6860106284498867,
+        0.8715388823674328
+      ],
+      "selected": {
+        "temporal": 1,
+        "geometry": "final_fc_tune2_E_G006_0",
+        "classify": {
+          "w_fout": 1.0,
+          "w_rec": 1.0,
+          "w_gout": 1.0,
+          "w_pout": 0.5,
+          "max_cost": 1.2,
+          "lam": 0.5,
+          "topk": 8
+        },
+        "gate": "hcost>q75",
+        "robust": 1,
+        "C": 3,
+        "gamma": 0.01
+      },
+      "vs_base_mcnemar": {
+        "variant_only_correct": 3,
+        "base_only_correct": 5,
+        "p_value": 0.7265625
+      }
+    },
+    {
+      "method": "Fully Classical",
+      "variant": "C",
+      "final_choice": false,
+      "cv_f1": 0.7883747961199821,
+      "test": {
+        "accuracy": 0.7066666666666667,
+        "balanced_accuracy": 0.7066666666666667,
+        "macro_f1": 0.7082828282828282,
+        "macro_auc": 0.8944000000000001
+      },
+      "test_f1_ci95": [
+        0.5993269517814173,
+        0.8040369380075262
+      ],
+      "selected": {
+        "w_image": 0.5,
+        "image_sub": {
+          "temporal": 1,
+          "geometry": "final_fc_tune2_E_G006_1",
+          "classify": {
+            "w_fout": 1.0,
+            "w_rec": 1.0,
+            "w_gout": 1.0,
+            "w_pout": 0.5,
+            "max_cost": 1.2,
+            "lam": 0.5,
+            "topk": 8
+          },
+          "gate": "none",
+          "robust": 0,
+          "C": 3,
+          "gamma": 0.1
+        },
+        "pitch_sub": {
+          "temporal": 0,
+          "geometry": "final_fc_tune2_E_G006_1",
+          "classify": {
+            "w_fout": 2.0,
+            "w_rec": 1.0,
+            "w_gout": 2.0,
+            "w_pout": 0.5,
+            "max_cost": 1.5,
+            "lam": 3.0,
+            "topk": 10
+          },
+          "gate": "none",
+          "robust": 0,
+          "C": 10,
+          "gamma": 0.01
+        }
+      },
+      "vs_base_mcnemar": {
+        "variant_only_correct": 6,
+        "base_only_correct": 14,
+        "p_value": 0.11531829833984375
+      }
+    }
+  ]
+}

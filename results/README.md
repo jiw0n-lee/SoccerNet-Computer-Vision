@@ -9,7 +9,7 @@ Every number here comes from **protocol P2** (notebook B3, `protocol.py`), appli
 - refit on train+val, **test evaluated once**; 95 % CI = bootstrap over the 75 test events; McNemar on the same events
 
 With 75 test events, ±≈0.05 is within noise; group-CV is the more reliable comparison.
-Raw outputs: `protocol_results.json` (B3), `learned_calib_results.json` (B5), `p2_best/` (B7).
+Raw outputs: `protocol_results.json` (B3), `improve_results.json` (B4), `learned_calib_results.json` (B5), `p2_best/` (B7).
 
 > **Limitation.** The tuned geometry settings and classify settings that P2 chooses from were found during development,
 > when test results were also looked at. P2 selects among them without test, but the candidate set itself is not fully
@@ -30,8 +30,10 @@ For each method and each feature set the configuration is selected separately.
 
 - In CV, pitch-space features (from the classical homography) beat image-only features, and the combination is best,
   for both methods.
-- **Player detection is the bottleneck of the fully classical version**: with pitch-space features only, YOLO players
-  give 0.790 and classical players 0.622 (same homography pipeline).
+- With pitch-space features only, YOLO players give 0.790 and classical players 0.622 (McNemar p = 0.012). The selected
+  homographies also differ between the two, so the gap is not due to player detection alone. Against YOLO detections
+  (training frames, match within 8 px, YOLO conf ≥ 0.3), the classical detector has recall 0.52 and precision 0.51
+  (`classical_players.py --split 0 --agree 300`).
 - McNemar (p < 0.05): YOLO-based beats Fully Classical when Fully Classical uses pitch or image features alone;
   Fully Classical pitch + image beats Fully Classical pitch-only (p = 0.003).
   The two pitch + image models are **not** significantly different from each other.
@@ -43,8 +45,8 @@ For each method and each feature set the configuration is selected separately.
 Classical Calib + YOLO, pitch + image. Selected configuration: geometry `tune2_E_G047_1`,
 classify (w_fout, w_rec, w_gout, w_pout) = (2, 1, 2, 0.5), λ = 3.0, top-k 10, robust = 1 (count features dropped),
 RBF-SVM C = 3, γ = 0.01; 49 features, of which 7 image features (`img_player_cnt` is dropped by robust = 1).
-Reproduced by notebook B7 (`visualize_best.py`), which rebuilds the model from `protocol_results.json` and checks that its
-75 test predictions equal those of B3. Files: `p2_best/metrics.json`, `p2_best/test_predictions.csv`,
+Notebook B7 (`visualize_best.py`) rebuilds this model from `protocol_results.json`.
+Files: `p2_best/metrics.json`, `p2_best/test_predictions.csv`,
 `figures/confusion_matrix.png` (B7 also draws representative events / best3, which contain SoccerNet frames and
 are therefore not in the repository).
 
@@ -88,11 +90,10 @@ McNemar on the same 75 test events: ours (YOLO, pitch + image) vs CCBV 13 : 8 co
 vs Hybrid 8 : 8, p = 1.0. No learned baseline differs significantly from ours on test.
 In group-CV the classical homography is the best calibration in every row, and with pitch-space features
 alone (where the homography matters most) it is also the best on test.
-→ The classical homography is **on par with or better than** a learned calibration, not clearly better.
 
 ## 4. Improvement attempts that were not adopted
 
-Notebook B4 (`improve.py`, same CV splits; the variant is chosen by CV): temporal features (A),
+Notebook B4 (`improve.py`, same CV splits; the variant is chosen by CV; raw output `improve_results.json`): temporal features (A),
 homography-quality gating (B), A+B and image/pitch late fusion (C) all had **lower** group-CV than the base model
 for both methods, so the base model is kept (test of the variants, for reference only: YOLO 0.818–0.866,
 Fully Classical 0.708–0.802; none significantly different from base).
